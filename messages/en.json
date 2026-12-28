@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "siteDescription": "Discreet financial administration and concierge services for high-net-worth individuals, families, executives and business owners across the United States.",
+    "home": {
+      "title": "Private Financial Concierge Services",
+      "description": "Your finances, handled — privately. Bill pay, cash flow, tax coordination, document organization and advisor coordination for discerning households."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Ten areas of discreet financial administration, from bill pay and cash flow to estate organization and coordination with your advisors."
+    },
+    "about": {
+      "title": "About",
+      "description": "Our philosophy, our values — discretion, a fiduciary mindset and responsiveness — and the team behind Clearbook Private Services."
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "description": "From a confidential discovery call to ongoing concierge support: how we begin working together."
+    },
+    "engagement": {
+      "title": "Engagement Options",
+      "description": "Two ways to work with us — Essential and Private — each tailored to your household. Pricing on request."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Answers to common questions about our services, privacy, getting started and fees."
+    },
+    "contact": {
+      "title": "Book a Consultation",
+      "description": "Request a confidential, no-obligation consultation with Clearbook Private Services."
+    }
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "home": "Home",
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "engagement": "Engagement",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "book": "Book a consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "skip": "Skip to main content",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "disclosures": "Disclosures"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "learnMoreAbout": "Learn more about {title}",
+    "viewAllServices": "View all services",
+    "seeHowItWorks": "See how it works",
+    "draftMarker": "Draft — for review",
+    "step": "Step {number}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Private financial concierge",
+      "title": "Your finances, handled — privately.",
+      "subtitle": "Clearbook takes care of the day-to-day running of your financial life — bills, cash flow, documents, deadlines and the advisors around you — with quiet precision and complete discretion.",
+      "primary": "Book a consultation",
+      "secondary": "Explore our services"
+    },
+    "whoWeServe": {
+      "eyebrow": "Who we serve",
+      "title": "For people whose time is their most valuable asset",
+      "intro": "Our clients have built complex, full lives. We make sure the administration behind them runs smoothly."
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Everything behind the scenes, in good order",
+      "intro": "A single, trusted team for the financial administration that usually falls between advisors."
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "A calm, considered beginning",
+      "intro": "Four unhurried steps from first conversation to ongoing support."
+    },
+    "trust": {
+      "eyebrow": "Confidentiality",
+      "title": "Discretion is not a feature. It is the foundation.",
+      "intro": "We are trusted with the details of private lives. These commitments shape everything we do."
+    },
+    "testimonials": {
+      "eyebrow": "Client perspectives",
+      "title": "In our clients’ words",
+      "note": "Testimonials shown are placeholders and will be replaced with approved client statements."
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "Frequently asked",
+      "cta": "Read all questions"
+    }
+  },
+  "cta": {
+    "eyebrow": "Begin privately",
+    "title": "A confidential conversation is the first step.",
+    "body": "Tell us a little about your situation. There is no obligation, and no sensitive financial information is needed to start.",
+    "button": "Book a consultation"
+  },
+  "servicesPage": {
+    "eyebrow": "Our services",
+    "title": "Thoughtful administration for every part of your financial life",
+    "intro": "Choose the areas you would like handled. Most clients begin with a few and add more over time."
+  },
+  "service": {
+    "eyebrow": "Service",
+    "whatItIs": "What it is",
+    "whoItsFor": "Who it’s for",
+    "included": "What’s included",
+    "howItWorks": "How it works",
+    "related": "Related services",
+    "breadcrumb": "Breadcrumb",
+    "allServices": "All services"
+  },
+  "about": {
+    "eyebrow": "About Clearbook",
+    "title": "Quiet competence, in your service",
+    "intro": "We are a private financial concierge firm. We take care of the details so that you, and the people who matter to you, do not have to.",
+    "philosophyEyebrow": "Philosophy",
+    "philosophyTitle": "Why we exist",
+    "valuesEyebrow": "Values",
+    "valuesTitle": "What guides us",
+    "teamEyebrow": "Team",
+    "teamTitle": "The people you will work with",
+    "teamNote": "Team profiles below are placeholders."
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "From first conversation to ongoing care",
+    "intro": "Every relationship begins slowly and deliberately. Here is what to expect at each stage."
+  },
+  "engagement": {
+    "eyebrow": "Engagement options",
+    "title": "Two ways to work with us",
+    "intro": "Each engagement is tailored to your household. These options describe typical scope; your proposal will reflect your needs exactly.",
+    "idealFor": "Ideal for",
+    "scope": "Typical scope",
+    "shared": "Every engagement includes",
+    "request": "Request pricing"
+  },
+  "faqPage": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered plainly",
+    "intro": "If you do not see your question here, we would be glad to answer it personally.",
+    "stillTitle": "Still have a question?",
+    "stillBody": "We are happy to talk it through in a confidential conversation.",
+    "contact": "Contact us"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book a consultation",
+    "intro": "Share a few details and we will be in touch to arrange a confidential, no-obligation conversation.",
+    "asideTitle": "Other ways to reach us",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Hours",
+    "location": "Location",
+    "form": {
+      "legend": "Consultation request",
+      "required": "Required",
+      "optional": "optional",
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "preferredContact": "Preferred contact method",
+      "preferredOptions": {
+        "email": "Email",
+        "phone": "Phone",
+        "either": "Either"
+      },
+      "services": "Services of interest",
+      "servicesHint": "Select any that apply.",
+      "complexity": "Approximate household complexity",
+      "complexityPlaceholder": "Select an option",
+      "complexityOptions": {
+        "straightforward": "Straightforward — one home, few accounts",
+        "moderate": "Moderate — several accounts or a second property",
+        "complex": "Complex — multiple properties, entities or household staff",
+        "highlyComplex": "Highly complex — multi-generational or multi-entity family affairs"
+      },
+      "message": "How can we help?",
+      "messageHint": "Please describe your situation in general terms only.",
+      "honeypot": "Leave this field empty",
+      "submit": "Send request",
+      "submitting": "Sending…",
+      "sensitiveNote": "Please do not include account numbers, Social Security numbers, balances or any other sensitive financial information. We will never ask for these through our website or by email.",
+      "successTitle": "Thank you. Your request has been received.",
+      "successBody": "A member of our team will be in touch within one business day to arrange a time to talk.",
+      "sendAnother": "Send another request",
+      "errorTitle": "Something went wrong",
+      "errorBody": "Your request could not be sent. Please try again, or contact us by email.",
+      "errorSummary": "Please correct the highlighted fields."
+    },
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "phoneInvalid": "Please enter a valid phone number, or leave it blank.",
+      "preferredRequired": "Please choose how you would like us to contact you.",
+      "phoneRequiredForPhone": "Please add a phone number so we can call you.",
+      "servicesRequired": "Please select at least one service.",
+      "complexityRequired": "Please choose an option.",
+      "messageRequired": "Please add a short message (at least 10 characters).",
+      "messageTooLong": "Please keep your message under 2,000 characters.",
+      "messageSensitive": "Your message appears to contain an account or Social Security number. Please remove it — we never need these details at this stage."
+    }
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "draftNotice": "Placeholder text — this document must be reviewed and finalized by a qualified attorney before launch."
+  },
+  "footer": {
+    "tagline": "Discreet financial administration and concierge services.",
+    "firm": "Firm",
+    "services": "Services",
+    "legal": "Legal",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "This page could not be found",
+    "body": "The page you are looking for may have moved. Please return to the home page.",
+    "home": "Return home"
+  }
+}

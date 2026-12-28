@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "siteDescription": "Administración financiera y servicios de concierge con total discreción para personas de alto patrimonio, familias, ejecutivos y empresarios en todo Estados Unidos.",
+    "home": {
+      "title": "Servicios privados de concierge financiero",
+      "description": "Sus finanzas, en buenas manos y con total privacidad. Pago de facturas, flujo de efectivo, coordinación fiscal, organización documental y coordinación con sus asesores."
+    },
+    "services": {
+      "title": "Servicios",
+      "description": "Diez áreas de administración financiera discreta, desde el pago de facturas y el flujo de efectivo hasta la organización patrimonial y la coordinación con sus asesores."
+    },
+    "about": {
+      "title": "Nosotros",
+      "description": "Nuestra filosofía, nuestros valores —discreción, mentalidad fiduciaria y capacidad de respuesta— y el equipo de Clearbook Private Services."
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Desde una llamada de descubrimiento confidencial hasta el acompañamiento continuo: así comenzamos a trabajar juntos."
+    },
+    "engagement": {
+      "title": "Opciones de servicio",
+      "description": "Dos formas de trabajar con nosotros —Esencial y Privado—, cada una adaptada a su hogar. Precios a solicitud."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Respuestas a preguntas comunes sobre nuestros servicios, la privacidad, los primeros pasos y los honorarios."
+    },
+    "contact": {
+      "title": "Agende una consulta",
+      "description": "Solicite una consulta confidencial y sin compromiso con Clearbook Private Services."
+    }
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "home": "Inicio",
+    "services": "Servicios",
+    "howItWorks": "Cómo funciona",
+    "engagement": "Opciones",
+    "about": "Nosotros",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "book": "Agende una consulta",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "skip": "Saltar al contenido principal",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "disclosures": "Divulgaciones"
+  },
+  "common": {
+    "learnMore": "Más información",
+    "learnMoreAbout": "Más información sobre {title}",
+    "viewAllServices": "Ver todos los servicios",
+    "seeHowItWorks": "Vea cómo funciona",
+    "draftMarker": "Borrador — para revisión",
+    "step": "Paso {number}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Concierge financiero privado",
+      "title": "Sus finanzas, en buenas manos. Con total privacidad.",
+      "subtitle": "Clearbook se encarga de la gestión cotidiana de su vida financiera —facturas, flujo de efectivo, documentos, plazos y los asesores que lo rodean— con precisión serena y absoluta discreción.",
+      "primary": "Agende una consulta",
+      "secondary": "Conozca nuestros servicios"
+    },
+    "whoWeServe": {
+      "eyebrow": "A quién servimos",
+      "title": "Para quienes su tiempo es su activo más valioso",
+      "intro": "Nuestros clientes han construido vidas plenas y complejas. Nosotros nos aseguramos de que la administración detrás de ellas funcione sin contratiempos."
+    },
+    "services": {
+      "eyebrow": "Servicios",
+      "title": "Todo lo que ocurre tras bambalinas, en orden",
+      "intro": "Un único equipo de confianza para la administración financiera que suele quedar entre un asesor y otro."
+    },
+    "process": {
+      "eyebrow": "Cómo funciona",
+      "title": "Un comienzo sereno y bien pensado",
+      "intro": "Cuatro pasos sin prisas, desde la primera conversación hasta el acompañamiento continuo."
+    },
+    "trust": {
+      "eyebrow": "Confidencialidad",
+      "title": "La discreción no es un atributo. Es el fundamento.",
+      "intro": "Nos confían los detalles de vidas privadas. Estos compromisos guían todo lo que hacemos."
+    },
+    "testimonials": {
+      "eyebrow": "La voz de nuestros clientes",
+      "title": "En palabras de nuestros clientes",
+      "note": "Los testimonios mostrados son marcadores de posición y se reemplazarán con declaraciones aprobadas de clientes."
+    },
+    "faq": {
+      "eyebrow": "Preguntas",
+      "title": "Preguntas frecuentes",
+      "cta": "Ver todas las preguntas"
+    }
+  },
+  "cta": {
+    "eyebrow": "Comience con privacidad",
+    "title": "Una conversación confidencial es el primer paso.",
+    "body": "Cuéntenos un poco sobre su situación. No hay ningún compromiso y no se necesita información financiera confidencial para empezar.",
+    "button": "Agende una consulta"
+  },
+  "servicesPage": {
+    "eyebrow": "Nuestros servicios",
+    "title": "Administración cuidadosa para cada aspecto de su vida financiera",
+    "intro": "Elija las áreas que desea delegar. La mayoría de los clientes comienza con algunas y agrega más con el tiempo."
+  },
+  "service": {
+    "eyebrow": "Servicio",
+    "whatItIs": "En qué consiste",
+    "whoItsFor": "Para quién es",
+    "included": "Qué incluye",
+    "howItWorks": "Cómo funciona",
+    "related": "Servicios relacionados",
+    "breadcrumb": "Ruta de navegación",
+    "allServices": "Todos los servicios"
+  },
+  "about": {
+    "eyebrow": "Sobre Clearbook",
+    "title": "Competencia serena, a su servicio",
+    "intro": "Somos una firma privada de concierge financiero. Nos ocupamos de los detalles para que usted, y las personas que le importan, no tengan que hacerlo.",
+    "philosophyEyebrow": "Filosofía",
+    "philosophyTitle": "Por qué existimos",
+    "valuesEyebrow": "Valores",
+    "valuesTitle": "Lo que nos guía",
+    "teamEyebrow": "Equipo",
+    "teamTitle": "Las personas con quienes trabajará",
+    "teamNote": "Los perfiles del equipo son marcadores de posición."
+  },
+  "howItWorks": {
+    "eyebrow": "Cómo funciona",
+    "title": "De la primera conversación al acompañamiento continuo",
+    "intro": "Cada relación comienza con calma y de forma deliberada. Esto es lo que puede esperar en cada etapa."
+  },
+  "engagement": {
+    "eyebrow": "Opciones de servicio",
+    "title": "Dos formas de trabajar con nosotros",
+    "intro": "Cada relación se adapta a su hogar. Estas opciones describen un alcance habitual; su propuesta reflejará exactamente sus necesidades.",
+    "idealFor": "Ideal para",
+    "scope": "Alcance habitual",
+    "shared": "Toda relación incluye",
+    "request": "Solicitar precios"
+  },
+  "faqPage": {
+    "eyebrow": "Preguntas",
+    "title": "Preguntas, con respuestas claras",
+    "intro": "Si no encuentra su pregunta aquí, con gusto la responderemos personalmente.",
+    "stillTitle": "¿Tiene alguna otra pregunta?",
+    "stillBody": "Con gusto la conversamos en una llamada confidencial.",
+    "contact": "Contáctenos"
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Agende una consulta",
+    "intro": "Compártanos algunos datos y nos pondremos en contacto para coordinar una conversación confidencial y sin compromiso.",
+    "asideTitle": "Otras formas de contactarnos",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "hours": "Horario",
+    "location": "Ubicación",
+    "form": {
+      "legend": "Solicitud de consulta",
+      "required": "Obligatorio",
+      "optional": "opcional",
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Número de teléfono",
+      "preferredContact": "Método de contacto preferido",
+      "preferredOptions": {
+        "email": "Correo electrónico",
+        "phone": "Teléfono",
+        "either": "Cualquiera"
+      },
+      "services": "Servicios de interés",
+      "servicesHint": "Seleccione todos los que correspondan.",
+      "complexity": "Complejidad aproximada del hogar",
+      "complexityPlaceholder": "Seleccione una opción",
+      "complexityOptions": {
+        "straightforward": "Sencilla — una vivienda, pocas cuentas",
+        "moderate": "Moderada — varias cuentas o una segunda propiedad",
+        "complex": "Compleja — varias propiedades, entidades o personal doméstico",
+        "highlyComplex": "Muy compleja — asuntos familiares multigeneracionales o con varias entidades"
+      },
+      "message": "¿Cómo podemos ayudarle?",
+      "messageHint": "Describa su situación solo en términos generales.",
+      "honeypot": "Deje este campo vacío",
+      "submit": "Enviar solicitud",
+      "submitting": "Enviando…",
+      "sensitiveNote": "Por favor, no incluya números de cuenta, números de Seguro Social, saldos ni ninguna otra información financiera confidencial. Nunca le pediremos estos datos a través de nuestro sitio web ni por correo electrónico.",
+      "successTitle": "Gracias. Hemos recibido su solicitud.",
+      "successBody": "Un integrante de nuestro equipo se pondrá en contacto en un plazo de un día hábil para coordinar una conversación.",
+      "sendAnother": "Enviar otra solicitud",
+      "errorTitle": "Algo salió mal",
+      "errorBody": "No pudimos enviar su solicitud. Inténtelo de nuevo o contáctenos por correo electrónico.",
+      "errorSummary": "Corrija los campos señalados."
+    },
+    "errors": {
+      "nameRequired": "Ingrese su nombre.",
+      "emailInvalid": "Ingrese un correo electrónico válido.",
+      "phoneInvalid": "Ingrese un número de teléfono válido o deje el campo vacío.",
+      "preferredRequired": "Elija cómo prefiere que lo contactemos.",
+      "phoneRequiredForPhone": "Agregue un número de teléfono para que podamos llamarle.",
+      "servicesRequired": "Seleccione al menos un servicio.",
+      "complexityRequired": "Elija una opción.",
+      "messageRequired": "Agregue un mensaje breve (al menos 10 caracteres).",
+      "messageTooLong": "Su mensaje debe tener menos de 2,000 caracteres.",
+      "messageSensitive": "Su mensaje parece contener un número de cuenta o de Seguro Social. Elimínelo, por favor: no necesitamos esos datos en esta etapa."
+    }
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "draftNotice": "Texto de marcador de posición: este documento debe ser revisado y finalizado por un abogado calificado antes del lanzamiento."
+  },
+  "footer": {
+    "tagline": "Administración financiera y servicios de concierge con total discreción.",
+    "firm": "Firma",
+    "services": "Servicios",
+    "legal": "Legal",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados."
+  },
+  "notFound": {
+    "title": "No pudimos encontrar esta página",
+    "body": "Es posible que la página que busca se haya movido. Regrese a la página de inicio.",
+    "home": "Volver al inicio"
+  }
+}

@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   Design tokens — Clearbook Private Services
+   Palette: deep navy + warm ivory + one muted bronze accent.
+   Contrast notes (WCAG AA):
+   - navy-900 on ivory-100  ≈ 16:1
+   - muted    on ivory-100  ≈ 7.2:1
+   - bronze-700 on ivory-100 ≈ 4.9:1  (use for small accent text on light backgrounds)
+   - bronze-400 on navy-900  ≈ 7.4:1  (use for accent text on dark backgrounds)
+   - bronze-500 is decorative only (lines, ornaments)
+------------------------------------------------------------------- */
+@theme {
+  --color-navy-950: #0a1320;
+  --color-navy-900: #0f1b2d;
+  --color-navy-800: #17263d;
+  --color-navy-700: #22344f;
+  --color-charcoal: #1e2530;
+
+  --color-ivory-50: #fbf9f5;
+  --color-ivory-100: #f7f3ec;
+  --color-ivory-200: #ede6da;
+  --color-ivory-300: #ddd3c3;
+
+  --color-bronze-300: #d4bc97;
+  --color-bronze-400: #c4a57a;
+  --color-bronze-500: #a8844f;
+  --color-bronze-700: #866438;
+
+  --color-muted: #4a5160;
+
+  --animate-soft-in: soft-in 0.9s ease-out both;
+
+  @keyframes soft-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@theme inline {
+  --font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-inter), 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory-100 font-sans text-navy-900 antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif font-medium tracking-tight text-balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  ::selection {
+    @apply bg-bronze-300 text-navy-900;
+  }
+
+  /* Visible, consistent focus ring for keyboard users */
+  :focus-visible {
+    outline: 2px solid var(--color-bronze-700);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: var(--color-bronze-400);
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-xs font-medium tracking-[0.22em] text-bronze-700 uppercase;
+  }
+
+  .on-dark .eyebrow {
+    @apply text-bronze-400;
+  }
+
+  .hairline {
+    @apply h-px w-16 bg-bronze-500;
+  }
+
+  /* Subtle paper-like grain, generated in CSS (no image files). */
+  .texture-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .prose-legal h2 {
+    @apply mt-10 mb-3 text-2xl text-navy-900;
+  }
+
+  .prose-legal p {
+    @apply mb-4 leading-relaxed text-muted;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Motion — soft fades only, and only when the visitor allows motion.
+------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in {
+    animation: var(--animate-soft-in);
+  }
+
+  .fade-in-delay {
+    animation: var(--animate-soft-in);
+    animation-delay: 0.15s;
+  }
+
+  /* Scroll-revealed sections (progressive enhancement: browsers without support simply show the content). */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: soft-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

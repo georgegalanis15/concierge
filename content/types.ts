@@ -1,0 +1,146 @@
+/**
+ * Content types. Every language file under /content/<locale>/ must satisfy these types,
+ * so TypeScript will tell you if a translation is missing a field or a service.
+ */
+
+export const serviceSlugs = [
+  'bill-pay-household-management',
+  'cash-flow-budgeting',
+  'tax-preparation-coordination',
+  'estate-document-organization',
+  'insurance-review',
+  'real-estate-property-finance',
+  'major-purchase-concierge',
+  'elder-family-financial-care',
+  'business-owner-executive-support',
+  'advisor-coordination',
+] as const;
+
+export type ServiceSlug = (typeof serviceSlugs)[number];
+
+export type IconName =
+  | 'household'
+  | 'cashflow'
+  | 'tax'
+  | 'vault'
+  | 'shield'
+  | 'property'
+  | 'key'
+  | 'family'
+  | 'briefcase'
+  | 'network';
+
+/** Language-independent service settings (see /content/services.ts). */
+export interface ServiceBase {
+  slug: ServiceSlug;
+  icon: IconName;
+  related: ServiceSlug[];
+}
+
+export interface Step {
+  title: string;
+  body: string;
+}
+
+/** Translatable service text (see /content/<locale>/services.ts). */
+export interface ServiceText {
+  title: string;
+  summary: string;
+  metaDescription: string;
+  whatItIs: string[];
+  whoItsFor: string[];
+  included: string[];
+  howItWorks: Step[];
+}
+
+export type Service = ServiceBase & ServiceText;
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+  /** Shown in the FAQ preview on the home page. */
+  featured?: boolean;
+}
+
+export interface FaqGroup {
+  id: string;
+  topic: string;
+  items: FaqItem[];
+}
+
+export interface TeamMember {
+  name: string;
+  role: string;
+  bio: string;
+  initials: string;
+  /** Optional: path to a photo in /public, e.g. "/team/jane.jpg". Shown with next/image. */
+  photo?: string;
+}
+
+export interface Testimonial {
+  quote: string;
+  attribution: string;
+  context: string;
+}
+
+export interface EngagementTier {
+  id: 'essential' | 'private';
+  name: string;
+  tagline: string;
+  idealFor: string;
+  scope: string[];
+  pricing: string;
+}
+
+export interface EngagementContent {
+  tiers: EngagementTier[];
+  shared: string[];
+  note: string;
+}
+
+export interface ProcessStep {
+  title: string;
+  summary: string;
+  details: string[];
+}
+
+export interface TitledText {
+  title: string;
+  body: string;
+}
+
+export interface CompanyContent {
+  philosophy: string[];
+  values: TitledText[];
+  audiences: TitledText[];
+  trustPoints: TitledText[];
+  credentialsPlaceholder: string;
+  /** Footer disclaimer — FOR CLIENT REVIEW before launch. */
+  disclaimer: string;
+  hours: string;
+  location: string;
+}
+
+export interface LegalDocument {
+  title: string;
+  description: string;
+  lastUpdated: string;
+  sections: { heading: string; paragraphs: string[] }[];
+}
+
+export interface LegalContent {
+  privacy: LegalDocument;
+  terms: LegalDocument;
+  disclosures: LegalDocument;
+}
+
+export interface LocaleContent {
+  services: Record<ServiceSlug, ServiceText>;
+  faqs: FaqGroup[];
+  team: TeamMember[];
+  testimonials: Testimonial[];
+  engagement: EngagementContent;
+  process: ProcessStep[];
+  company: CompanyContent;
+  legal: LegalContent;
+}
