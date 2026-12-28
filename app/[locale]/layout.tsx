@@ -14,16 +14,17 @@ import { JsonLd } from '@/components/JsonLd';
 import '../globals.css';
 
 // Fonts are downloaded at build time and self-hosted by Next.js (no runtime requests to Google).
+// The basic "latin" subset already covers Spanish (á é í ó ú ñ ü ¿ ¡).
 const serif = Cormorant_Garamond({
-  subsets: ['latin', 'latin-ext'],
-  weight: ['400', '500', '600'],
+  subsets: ['latin'],
+  weight: ['400', '500'],
   style: ['normal', 'italic'],
   variable: '--font-cormorant',
   display: 'swap',
 });
 
 const sans = Inter({
-  subsets: ['latin', 'latin-ext'],
+  subsets: ['latin'],
   variable: '--font-inter',
   display: 'swap',
 });

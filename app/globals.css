@@ -6,7 +6,7 @@
    Contrast notes (WCAG AA):
    - navy-900 on ivory-100  ≈ 16:1
    - muted    on ivory-100  ≈ 7.2:1
-   - bronze-700 on ivory-100 ≈ 4.9:1  (use for small accent text on light backgrounds)
+   - bronze-700 on ivory-100 ≈ 5.7:1, on ivory-200 ≈ 5.1:1 (small accent text on light backgrounds)
    - bronze-400 on navy-900  ≈ 7.4:1  (use for accent text on dark backgrounds)
    - bronze-500 is decorative only (lines, ornaments)
 ------------------------------------------------------------------- */
@@ -25,7 +25,7 @@
   --color-bronze-300: #d4bc97;
   --color-bronze-400: #c4a57a;
   --color-bronze-500: #a8844f;
-  --color-bronze-700: #866438;
+  --color-bronze-700: #7a5a30;
 
   --color-muted: #4a5160;
 
@@ -103,8 +103,22 @@
     @apply h-px w-16 bg-bronze-500;
   }
 
-  /* Subtle paper-like grain, generated in CSS (no image files). */
+  /* Subtle paper-like grain, generated in CSS (no image files).
+     Drawn on a pseudo-element so large sections are not treated as an "image" for LCP. */
   .texture-grain {
+    isolation: isolate;
+  }
+
+  .texture-grain:not(.absolute, .fixed, .sticky) {
+    position: relative;
+  }
+
+  .texture-grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
@@ -130,10 +144,20 @@
     animation-delay: 0.15s;
   }
 
-  /* Scroll-revealed sections (progressive enhancement: browsers without support simply show the content). */
+  /* Scroll-revealed sections: a gentle rise only — no transparency, so text keeps full contrast
+     at every scroll position. Browsers without support simply show the content. */
+  @keyframes soft-rise {
+    from {
+      transform: translateY(14px);
+    }
+    to {
+      transform: none;
+    }
+  }
+
   @supports (animation-timeline: view()) {
     .reveal {
-      animation: soft-in linear both;
+      animation: soft-rise linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 35%;
     }

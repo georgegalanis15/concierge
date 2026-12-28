@@ -14,7 +14,7 @@ interface Props {
 /** Title band at the top of inner pages. */
 export function PageHeader({ eyebrow, title, intro, children, top }: Props) {
   return (
-    <section className="texture-grain relative isolate overflow-hidden border-b border-navy-900/10 bg-ivory-200">
+    <section className="relative isolate overflow-hidden border-b border-navy-900/10 bg-ivory-200">
       <FlutedOrnament className="absolute inset-y-0 right-0 -z-10 hidden w-1/3 text-bronze-500/20 md:block [mask-image:linear-gradient(to_left,black,transparent)]" />
       <Container className="py-20 sm:py-28">
         {top}

@@ -7,7 +7,7 @@ import type { AppLocale } from '@/i18n/routing';
 export async function Hero({ locale }: { locale: AppLocale }) {
   const t = await getTranslations({ locale, namespace: 'home.hero' });
   return (
-    <section aria-labelledby="hero-title" className="on-dark texture-grain relative isolate overflow-hidden bg-navy-900 text-ivory-50">
+    <section aria-labelledby="hero-title" className="on-dark relative isolate overflow-hidden bg-navy-900 text-ivory-50">
       <ArchOrnament className="absolute -right-24 bottom-0 -z-10 h-[85%] w-auto text-bronze-500/25 sm:right-0 lg:right-[4%]" />
       <div
         aria-hidden="true"

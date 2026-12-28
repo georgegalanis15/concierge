@@ -47,20 +47,20 @@ export default async function ContactPage({ params }: Props) {
             </h2>
             <dl className="mt-8 space-y-6">
               {details.map((d) => (
-                <div key={d.label} className="flex gap-4">
-                  <Icon name={d.icon} className="mt-0.5 size-5 text-bronze-700" />
-                  <div>
-                    <dt className="text-xs font-medium tracking-[0.18em] text-muted uppercase">{d.label}</dt>
-                    <dd className="mt-1 text-navy-900">
-                      {d.href ? (
-                        <a href={d.href} className="underline decoration-bronze-500/50 underline-offset-4 hover:decoration-navy-900">
-                          {d.value}
-                        </a>
-                      ) : (
-                        d.value
-                      )}
-                    </dd>
-                  </div>
+                <div key={d.label}>
+                  <dt className="flex items-center gap-3 text-xs font-medium tracking-[0.18em] text-muted uppercase">
+                    <Icon name={d.icon} className="size-5 text-bronze-700" />
+                    {d.label}
+                  </dt>
+                  <dd className="mt-1 pl-8 text-navy-900">
+                    {d.href ? (
+                      <a href={d.href} className="underline decoration-bronze-500/50 underline-offset-4 hover:decoration-navy-900">
+                        {d.value}
+                      </a>
+                    ) : (
+                      d.value
+                    )}
+                  </dd>
                 </div>
               ))}
             </dl>
