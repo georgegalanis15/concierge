@@ -120,6 +120,12 @@ export interface Audience extends TitledText {
 
 export interface CompanyContent {
   philosophy: string[];
+  /** "Why METRON" on the About page. Wrap a word in *asterisks* to set it in italics. */
+  nameMeaning: {
+    greek: string;
+    gloss: string;
+    paragraphs: string[];
+  };
   values: TitledText[];
   audiences: Audience[];
   trustPoints: TitledText[];

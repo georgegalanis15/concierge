@@ -8,6 +8,15 @@ export const company: CompanyContent = {
     'METRON exists to carry that weight with care. We work in the background, keep things in order, and bring you only what genuinely needs your judgment. Our measure of success is simple: fewer things on your mind.',
     'We are deliberately not an investment firm, a tax practice or a law firm. That independence lets us sit beside your trusted advisors, not compete with them — and focus entirely on keeping your financial life running well.',
   ],
+  nameMeaning: {
+    greek: 'μέτρον',
+    gloss: 'Ancient Greek · noun · “measure”',
+    paragraphs: [
+      'The word *metron* is ancient Greek for “measure”, the root of the English word “meter”. It echoes the Greek saying *metron ariston*, “moderation is best”, a maxim attributed to Cleobulus, one of the Seven Sages of ancient Greece.',
+      'We chose it because it describes how we work: precision in the details and balance in the whole. Every payment reconciled, every deadline tracked and every document in its place, handled with a calm, proportionate approach that brings you only what needs your attention.',
+      'It is also the standard we hold ourselves to: everything in good measure, nothing overlooked and nothing overdone.',
+    ],
+  },
   values: [
     {
       title: 'Discretion',

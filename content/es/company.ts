@@ -8,6 +8,15 @@ export const company: CompanyContent = {
     'METRON existe para llevar esa carga con cuidado. Trabajamos en segundo plano, mantenemos todo en orden y le presentamos solo lo que realmente requiere su criterio. Nuestra medida de éxito es sencilla: que usted tenga menos asuntos en mente.',
     'Deliberadamente no somos una firma de inversión, un despacho fiscal ni un bufete de abogados. Esa independencia nos permite trabajar junto a sus asesores de confianza, no competir con ellos, y concentrarnos por completo en que su vida financiera funcione bien.',
   ],
+  nameMeaning: {
+    greek: 'μέτρον',
+    gloss: 'Griego antiguo · sustantivo · “medida”',
+    paragraphs: [
+      'La palabra *metron* significa “medida” en griego antiguo y es la raíz de la palabra “metro”. Evoca la máxima griega *metron ariston*, “la moderación es lo mejor”, atribuida a Cleóbulo, uno de los Siete Sabios de Grecia.',
+      'La elegimos porque describe nuestra forma de trabajar: precisión en los detalles y equilibrio en el conjunto. Cada pago conciliado, cada plazo controlado y cada documento en su lugar, con un enfoque sereno y proporcionado que le presenta solo lo que requiere su atención.',
+      'Es también el estándar que nos exigimos: todo en su justa medida, nada pasado por alto y nada en exceso.',
+    ],
+  },
   values: [
     {
       title: 'Discreción',

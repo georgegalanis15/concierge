@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getContent } from '@/content';
+import { site } from '@/content/site';
 import { pageMetadata } from '@/lib/seo';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -11,6 +12,11 @@ import { ConsultationCTA } from '@/components/sections/ConsultationCTA';
 import { asLocale } from '@/i18n/routing';
 
 type Props = { params: Promise<{ locale: string }> };
+
+/** Sets words wrapped in *asterisks* in italics (used for the Greek terms in "Why METRON"). */
+function withItalics(text: string) {
+  return text.split(/\*(.+?)\*/).map((part, i) => (i % 2 === 1 ? <em key={i}>{part}</em> : part));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const locale = asLocale((await params).locale);
@@ -39,6 +45,32 @@ export default async function AboutPage({ params }: Props) {
                 {p}
               </p>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      <section aria-labelledby="name-title" className="border-t border-navy-900/10 bg-ivory-50 py-20 sm:py-28">
+        <Container className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <SectionHeading id="name-title" eyebrow={t('nameEyebrow')} title={t('nameTitle')} />
+          </div>
+          <div className="lg:col-span-8">
+            <div className="border-l border-bronze-500/70 pl-6 sm:pl-8">
+              <p className="flex flex-wrap items-baseline gap-x-5 gap-y-1 font-serif text-navy-900">
+                <span className="text-5xl tracking-[0.1em] sm:text-6xl">{site.shortName}</span>
+                <span lang="el" className="text-3xl text-bronze-700 italic">
+                  {company.nameMeaning.greek}
+                </span>
+              </p>
+              <p className="mt-3 text-sm tracking-wide text-muted">{company.nameMeaning.gloss}</p>
+            </div>
+            <div className="mt-10 space-y-6 text-lg leading-relaxed text-muted">
+              {company.nameMeaning.paragraphs.map((p, i) => (
+                <p key={i} className={i === 0 ? 'font-serif text-2xl leading-snug text-navy-900 sm:text-3xl' : undefined}>
+                  {withItalics(p)}
+                </p>
+              ))}
+            </div>
           </div>
         </Container>
       </section>
