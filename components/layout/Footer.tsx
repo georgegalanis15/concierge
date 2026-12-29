@@ -19,6 +19,7 @@ export async function Footer({ locale }: { locale: AppLocale }) {
     { href: '/about', label: nav('about') },
     { href: '/how-it-works', label: nav('howItWorks') },
     { href: '/engagement-options', label: nav('engagement') },
+    { href: '/partners', label: nav('partners') },
     { href: '/faq', label: nav('faq') },
     { href: '/contact', label: nav('contact') },
   ];

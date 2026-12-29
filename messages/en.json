@@ -3,11 +3,11 @@
     "siteDescription": "Discreet financial administration and concierge services for high-net-worth individuals, families, executives and business owners across the United States.",
     "home": {
       "title": "Private Financial Concierge Services",
-      "description": "Your finances, handled — privately. Bill pay, cash flow, tax coordination, document organization and advisor coordination for discerning households."
+      "description": "Your finances, handled — privately. Bill pay, cash flow, tax coordination, medical claims, document organization and advisor coordination for discerning households."
     },
     "services": {
       "title": "Services",
-      "description": "Ten areas of discreet financial administration, from bill pay and cash flow to estate organization and coordination with your advisors."
+      "description": "Twelve areas of discreet financial administration, from bill pay and cash flow to medical claims, life transitions and coordination with your advisors."
     },
     "about": {
       "title": "About",
@@ -28,6 +28,10 @@
     "contact": {
       "title": "Book a Consultation",
       "description": "Request a confidential, no-obligation consultation with METRON Private Services."
+    },
+    "partners": {
+      "title": "For Professionals",
+      "description": "How METRON Private Services works alongside estate and elder law attorneys, CPAs, wealth advisors and care managers to support their clients."
     }
   },
   "nav": {
@@ -46,7 +50,8 @@
     "skip": "Skip to main content",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
-    "disclosures": "Disclosures"
+    "disclosures": "Disclosures",
+    "partners": "For Professionals"
   },
   "common": {
     "learnMore": "Learn more",
@@ -66,8 +71,8 @@
     },
     "whoWeServe": {
       "eyebrow": "Who we serve",
-      "title": "For people whose time is their most valuable asset",
-      "intro": "Our clients have built complex, full lives. We make sure the administration behind them runs smoothly."
+      "title": "Support shaped around your stage of life",
+      "intro": "Whether you are short on time, caring for a parent or facing a major change, we take the financial administration off your hands."
     },
     "services": {
       "eyebrow": "Services",
@@ -126,7 +131,11 @@
     "valuesTitle": "What guides us",
     "teamEyebrow": "Team",
     "teamTitle": "The people you will work with",
-    "teamNote": "Team profiles below are placeholders."
+    "teamNote": "Team profiles below are placeholders.",
+    "partnersEyebrow": "For professionals",
+    "partnersTitle": "Working alongside your advisors",
+    "partnersBody": "Many clients come to us through the attorneys, CPAs, wealth advisors and care managers who already advise them. We support their work and never replace it.",
+    "partnersLink": "How we work with professionals"
   },
   "howItWorks": {
     "eyebrow": "How it works",
@@ -224,5 +233,19 @@
     "title": "This page could not be found",
     "body": "The page you are looking for may have moved. Please return to the home page.",
     "home": "Return home"
+  },
+  "partners": {
+    "eyebrow": "For professionals",
+    "title": "A trusted partner for the professionals your clients rely on",
+    "intro": "Attorneys, CPAs, wealth advisors and care managers often see clients struggling with financial administration that falls outside their role. We take it on carefully, confidentially and without stepping on your work.",
+    "groupsTitle": "Who we work with",
+    "principlesEyebrow": "How we work with you",
+    "principlesTitle": "Clear roles, complete discretion",
+    "cta": {
+      "eyebrow": "Start a conversation",
+      "title": "Let’s talk about how we can support your clients.",
+      "body": "We would be glad to explain how we work and how an introduction would be handled. No client details are needed for a first conversation.",
+      "button": "Get in touch"
+    }
   }
 }

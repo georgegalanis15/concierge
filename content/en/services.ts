@@ -4,9 +4,9 @@ export const services: Record<ServiceSlug, ServiceText> = {
   'bill-pay-household-management': {
     title: 'Bill Pay & Household Financial Management',
     summary:
-      'We run the financial side of your household — bills, staff payroll coordination, subscriptions and accounts — so nothing is missed and nothing needs your attention unless it should.',
+      'We run the financial side of your household — bills, household payroll, subscriptions and accounts — so nothing is missed and nothing needs your attention unless it should.',
     metaDescription:
-      'Discreet bill pay and household financial management for busy families and executives. Every payment on time, every account reconciled.',
+      'Discreet bill pay, household payroll and vendor negotiation for busy families and executives. Every payment on time, every account reconciled.',
     whatItIs: [
       'A dedicated team manages the steady flow of household obligations on your behalf: utilities, property bills, memberships, staff payments, tuition, and the dozens of small items that accumulate across multiple homes.',
       'You approve how much authority we hold. We pay, reconcile, flag anything unusual and give you a clear monthly summary — so you always know where things stand without having to look.',
@@ -18,9 +18,10 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Scheduled and on-demand bill payment under approval rules you set',
-      'Monthly reconciliation of household accounts',
+      'Monthly reconciliation of bank and credit card accounts',
       'Review of invoices and statements for errors or unusual activity',
-      'Coordination of household staff payments with your payroll provider',
+      'Household payroll for nannies, housekeepers and landscapers, run through your payroll provider',
+      'Review of recurring bills and negotiation with vendors and service providers for better terms',
       'Subscription, membership and renewal tracking',
       'A concise monthly summary in plain language',
     ],
@@ -96,10 +97,10 @@ export const services: Record<ServiceSlug, ServiceText> = {
     summary:
       'Your important documents — estate plans, deeds, policies, titles and account records — organized, current and findable by the right people at the right time.',
     metaDescription:
-      'Estate and document organization, secure records and digital vault guidance. Know where everything is, and who can access it.',
+      'Estate and document organization and a secure family records vault. Know where everything is, and who can access it.',
     whatItIs: [
       'We build a well-structured record of your important documents and the information your family and advisors would need in an emergency.',
-      'We guide you in choosing and setting up a secure digital vault, establish who should have access, and keep it current as life changes. We do not draft legal documents; we work with your attorney.',
+      'We set up and maintain a secure family records vault for your critical documents, agree who should have access, and keep it current as life changes. We do not draft legal documents; we work with your attorney.',
     ],
     whoItsFor: [
       'Families who have estate plans but are unsure where every document is',
@@ -108,7 +109,7 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Inventory of key legal, property, insurance and financial documents',
-      'Guidance on selecting and configuring a secure digital vault',
+      'Set-up and ongoing upkeep of a secure family records vault',
       'An access plan agreed with you and your attorney',
       'An emergency information summary for designated family members',
       'Annual review prompts for documents that need updating',
@@ -116,7 +117,7 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     howItWorks: [
       { title: 'Inventory', body: 'We locate and catalogue what exists today — and note what is missing.' },
-      { title: 'Organize', body: 'We set up a secure, logical structure and agree who can see what.' },
+      { title: 'Organize', body: 'We set up your family records vault in a logical structure and agree who can see what.' },
       { title: 'Maintain', body: 'We keep records current and prompt reviews as circumstances change.' },
     ],
   },
@@ -214,12 +215,12 @@ export const services: Record<ServiceSlug, ServiceText> = {
   'elder-family-financial-care': {
     title: 'Elder & Family Financial Care',
     summary:
-      'Gentle, respectful support for aging parents and family members — bills, benefits, care costs and paperwork — with clear visibility for the people who care for them.',
+      'Gentle, respectful support for aging parents and family members — bills, benefits, care costs, medical claims and paperwork — that helps them stay independent without placing the burden on their adult children.',
     metaDescription:
-      'Elder and family financial care: support for aging parents with bills, benefits, care costs and paperwork, with visibility for family.',
+      'Elder financial care: support for aging parents with bills, fraud watch, medical claims and paperwork, preserving independence without burdening family.',
     whatItIs: [
       'When a parent or relative needs help with their finances, families often struggle with distance, time and difficult conversations. We step in carefully and with dignity.',
-      'We manage day-to-day finances, watch for scams and unusual activity, organize care-related costs and keep designated family members informed — always within the authority that has been properly granted.',
+      'We manage day-to-day finances, watch for fraud and scams, flag unusual activity, sort out medical bills and keep designated family members informed — always within the authority that has been properly granted. Parents stay in charge of their own lives, and their children gain peace of mind instead of a second job.',
     ],
     whoItsFor: [
       'Adult children supporting a parent from a distance',
@@ -228,8 +229,9 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Bill pay and account oversight for the family member',
-      'Monitoring for unusual transactions and common scams',
+      'Watching for fraud and scams, with unusual activity flagged promptly',
       'Organization of medical, care and benefit paperwork',
+      'Medical bill and insurance claim follow-up',
       'Coordination with care providers on billing',
       'Regular updates to designated family members',
       'Coordination with the family’s attorney on authority documents',
@@ -238,6 +240,66 @@ export const services: Record<ServiceSlug, ServiceText> = {
       { title: 'Listen', body: 'We meet with the family — and, where possible, the person we will support.' },
       { title: 'Establish', body: 'We confirm proper authority and agree how updates will be shared.' },
       { title: 'Care', body: 'We handle the day-to-day and keep everyone appropriately informed.' },
+    ],
+  },
+
+  'medical-bill-claim-advocacy': {
+    title: 'Medical Bill & Claim Advocacy',
+    summary:
+      'We check medical bills against what your insurer says you owe, catch errors and follow up with providers and insurers until each claim is resolved — so you are not the one on hold.',
+    metaDescription:
+      'Medical bill and insurance claim advocacy: bills checked against insurer statements, billing errors caught, claims and appeal paperwork followed through.',
+    whatItIs: [
+      'Medical billing is confusing even when everything goes right. Statements arrive from several providers, insurers explain benefits in their own language, and errors are common. We organize it all and make sure you pay only what you actually owe.',
+      'With your written authorization, we speak with providers and insurers on your behalf, track every open claim and prepare appeal paperwork when a claim is denied. We do not give legal or medical advice and cannot guarantee the outcome of any claim or appeal.',
+    ],
+    whoItsFor: [
+      'Families dealing with a hospital stay, surgery or ongoing treatment',
+      'Aging parents receiving care from several providers',
+      'Busy professionals with no time to dispute bills or wait on hold',
+    ],
+    included: [
+      'Matching each medical bill against your insurer’s explanation of benefits',
+      'Spotting duplicate charges, billing errors and out-of-network surprises',
+      'Follow-up calls and letters with providers and insurers',
+      'Tracking of every open claim through to resolution',
+      'Preparation of appeal paperwork for denied claims',
+      'Payment of confirmed balances under approval rules you set',
+    ],
+    howItWorks: [
+      { title: 'Gather', body: 'We collect bills, insurance statements and the authorizations we need to act for you.' },
+      { title: 'Review', body: 'We compare what was billed, covered and owed, and list anything that looks wrong.' },
+      { title: 'Resolve', body: 'We follow up until each claim is settled, then pay only what is correctly due.' },
+    ],
+  },
+
+  'life-transition-support': {
+    title: 'Life Transition Support',
+    summary:
+      'Calm, step-by-step financial organization after the loss of a spouse, a divorce or an inheritance — when there is a great deal to handle and little energy to handle it.',
+    metaDescription:
+      'Life transition support after widowhood, divorce or inheritance: accounts inventoried, claims filed and paperwork organized step by step with your attorney.',
+    whatItIs: [
+      'Major life changes arrive with a wave of paperwork: accounts to locate, benefits and policies to claim, titles to change and deadlines that do not wait. It all lands at the moment you are least able to face it.',
+      'We bring order gently and at your pace: a clear inventory, a step-by-step checklist and a calendar of what is due, coordinated with your attorney, CPA and wealth manager. We do not give legal, tax or investment advice; we make sure nothing is missed while you take the time you need.',
+    ],
+    whoItsFor: [
+      'Surviving spouses taking over finances their partner used to manage',
+      'Individuals separating their finances during or after a divorce',
+      'Heirs and executors receiving or settling an inheritance',
+    ],
+    included: [
+      'An inventory of accounts, policies, debts and recurring bills',
+      'A step-by-step checklist and a calendar of deadlines',
+      'Help filing life insurance, pension and benefit claims',
+      'Coordination of retitling and beneficiary paperwork with your attorney',
+      'Uninterrupted bill pay so nothing lapses during the transition',
+      'Organized records for your attorney, CPA and wealth manager',
+    ],
+    howItWorks: [
+      { title: 'Steady', body: 'We make sure essential bills are paid and nothing urgent is missed.' },
+      { title: 'Inventory', body: 'We locate and list every account, policy and obligation.' },
+      { title: 'Settle', body: 'We work through the checklist with your advisors, one step at a time.' },
     ],
   },
 

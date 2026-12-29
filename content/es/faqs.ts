@@ -23,6 +23,16 @@ export const faqs: FaqGroup[] = [
         answer:
           'Sí, y lo preferimos. Gran parte de nuestro trabajo consiste en coordinar con su abogado, su CPA y su gestor patrimonial para que todos tengan lo que necesitan cuando lo necesitan.',
       },
+      {
+        question: '¿Pueden ayudarme con facturas médicas y reclamaciones al seguro?',
+        answer:
+          'Sí. Con su autorización por escrito, cotejamos las facturas con los estados de su aseguradora, damos seguimiento a errores y reclamaciones rechazadas, y preparamos la documentación de apelación. No podemos garantizar el resultado de una reclamación, pero nos aseguramos de que nada se pase por alto ni quede sin respuesta.',
+      },
+      {
+        question: '¿Pueden ayudarme tras un fallecimiento, un divorcio o una herencia?',
+        answer:
+          'Sí. Aportamos una organización serena y paso a paso al lado financiero de los grandes cambios de vida: localizar cuentas, tramitar reclamaciones, mantener las facturas al día y coordinar los trámites con su abogado, al ritmo que a usted le convenga.',
+      },
     ],
   },
   {
@@ -66,6 +76,11 @@ export const faqs: FaqGroup[] = [
         question: '¿Trabajan con clientes en distintos estados?',
         answer:
           'Sí. Somos una firma totalmente virtual que atiende a clientes en todo Estados Unidos, incluidas familias con viviendas en varios estados.',
+      },
+      {
+        question: 'Soy abogado, CPA o asesor. ¿Cómo funcionan las referencias?',
+        answer:
+          'Preséntenos a su cliente o pídale que se comunique directamente con nosotros. Acordamos el alcance con él, le mantenemos informado con su permiso y le remitimos cualquier pregunta de asesoría. No pagamos ni aceptamos honorarios por referencia. Puede leer más en nuestra página Para profesionales.',
       },
     ],
   },

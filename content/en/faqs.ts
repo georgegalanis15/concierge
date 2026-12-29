@@ -23,6 +23,16 @@ export const faqs: FaqGroup[] = [
         answer:
           'Yes, and we prefer to. Most of our work involves coordinating with your attorney, CPA and wealth manager so everyone has what they need, when they need it.',
       },
+      {
+        question: 'Can you help with medical bills and insurance claims?',
+        answer:
+          'Yes. With your written authorization, we check bills against your insurer’s statements, follow up on errors and denied claims, and prepare appeal paperwork. We cannot guarantee the outcome of a claim, but we make sure nothing is overlooked or left unanswered.',
+      },
+      {
+        question: 'Can you help after a death, divorce or inheritance?',
+        answer:
+          'Yes. We bring calm, step-by-step organization to the financial side of major life changes: locating accounts, filing claims, keeping bills paid and coordinating paperwork with your attorney, at a pace that suits you.',
+      },
     ],
   },
   {
@@ -66,6 +76,11 @@ export const faqs: FaqGroup[] = [
         question: 'Do you work with clients outside one state?',
         answer:
           'Yes. We are a fully virtual firm serving clients across the United States, including families with homes in several states.',
+      },
+      {
+        question: 'I am an attorney, CPA or advisor. How do referrals work?',
+        answer:
+          'Introduce us to your client, or have them contact us directly. We agree the scope with them, keep you informed with their permission and refer any questions of advice back to you. We neither pay nor accept referral fees. You can read more on our For Professionals page.',
       },
     ],
   },

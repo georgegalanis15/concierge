@@ -17,6 +17,8 @@ const paths: Record<IconName | UiIcon, string[]> = {
     'M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6',
     'M15.5 14.3c.5-.2 1-.3 1.5-.3 2.8 0 5 2.2 5 5',
   ],
+  medical: ['M6 5h12v16H6z', 'M9 3h6v4H9z', 'M12 10.5v6', 'M9 13.5h6'],
+  signpost: ['M12 3v18', 'M8 21h8', 'M5 5.5h11l2.5 2.5-2.5 2.5H5z', 'M19 12.5H8l-2.5 2.5L8 17.5h11z'],
   briefcase: ['M3 7h18v13H3z', 'M8 7V4h8v3', 'M3 13h18', 'M11 13v2h2v-2'],
   network: [
     'M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4z',

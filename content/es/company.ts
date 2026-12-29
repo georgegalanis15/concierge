@@ -24,20 +24,24 @@ export const company: CompanyContent = {
   ],
   audiences: [
     {
-      title: 'Particulares',
-      body: 'Personas que prefieren dedicar su tiempo a cualquier cosa que no sean trámites, estados de cuenta y calendarios de pago.',
+      title: 'Ejecutivos y fundadores',
+      body: 'Parejas profesionales con doble ingreso, ejecutivos y fundadores con poco tiempo libre. Recupere horas cada mes y no vuelva a olvidar una factura del hogar ni un plazo fiscal.',
+      services: ['business-owner-executive-support', 'bill-pay-household-management', 'tax-preparation-coordination'],
     },
     {
-      title: 'Familias',
-      body: 'Hogares con varias residencias y varias generaciones que necesitan un centro sereno y organizado para su vida financiera.',
+      title: 'Familias con varias residencias',
+      body: 'Hogares con varias propiedades, personal doméstico y numerosas pólizas, gestionados desde un centro sereno y organizado.',
+      services: ['real-estate-property-finance', 'bill-pay-household-management', 'insurance-review'],
     },
     {
-      title: 'Ejecutivos',
-      body: 'Líderes con compensación compleja y agendas exigentes que necesitan que sus finanzas personales simplemente funcionen.',
+      title: 'Padres mayores y sus familias',
+      body: 'Un apoyo que ayuda a los padres a mantener su independencia —vigilando fraudes y poniendo en orden las facturas médicas— sin trasladar la carga a sus hijos adultos.',
+      services: ['elder-family-financial-care', 'medical-bill-claim-advocacy', 'estate-document-organization'],
     },
     {
-      title: 'Empresarios',
-      body: 'Fundadores y dueños que desean una separación clara —y una coordinación fluida— entre las finanzas del negocio y las personales.',
+      title: 'Transiciones de vida',
+      body: 'Tras la pérdida del cónyuge, un divorcio o una herencia: organización financiera serena y paso a paso cuando todo parece demasiado.',
+      services: ['life-transition-support', 'estate-document-organization', 'advisor-coordination'],
     },
   ],
   trustPoints: [

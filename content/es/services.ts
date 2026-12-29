@@ -5,9 +5,9 @@ export const services: Record<ServiceSlug, ServiceText> = {
   'bill-pay-household-management': {
     title: 'Pago de facturas y gestión financiera del hogar',
     summary:
-      'Gestionamos el lado financiero de su hogar —facturas, coordinación de pagos al personal, suscripciones y cuentas— para que nada se pase por alto y nada requiera su atención salvo cuando deba.',
+      'Gestionamos el lado financiero de su hogar —facturas, nómina del personal doméstico, suscripciones y cuentas— para que nada se pase por alto y nada requiera su atención salvo cuando deba.',
     metaDescription:
-      'Pago de facturas y gestión financiera del hogar, con total discreción, para familias y ejecutivos. Cada pago a tiempo, cada cuenta conciliada.',
+      'Pago de facturas, nómina del personal doméstico y negociación con proveedores, con total discreción, para familias y ejecutivos. Cada pago a tiempo, cada cuenta conciliada.',
     whatItIs: [
       'Un equipo dedicado administra en su nombre el flujo constante de obligaciones del hogar: servicios, gastos de propiedades, membresías, pagos al personal, colegiaturas y las decenas de pequeños asuntos que se acumulan entre varias residencias.',
       'Usted decide cuánta autoridad tenemos. Pagamos, conciliamos, señalamos cualquier anomalía y le entregamos un resumen mensual claro, para que siempre sepa cómo están las cosas sin tener que revisarlas.',
@@ -19,9 +19,10 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Pago programado y puntual de facturas según las reglas de aprobación que usted defina',
-      'Conciliación mensual de las cuentas del hogar',
+      'Conciliación mensual de cuentas bancarias y tarjetas de crédito',
       'Revisión de facturas y estados de cuenta para detectar errores o actividad inusual',
-      'Coordinación de los pagos al personal doméstico con su proveedor de nómina',
+      'Nómina de niñeras, personal de limpieza y jardineros, gestionada a través de su proveedor de nómina',
+      'Revisión de las facturas recurrentes y negociación con proveedores para obtener mejores condiciones',
       'Seguimiento de suscripciones, membresías y renovaciones',
       'Un resumen mensual breve y en lenguaje claro',
     ],
@@ -97,10 +98,10 @@ export const services: Record<ServiceSlug, ServiceText> = {
     summary:
       'Sus documentos importantes —planes sucesorios, escrituras, pólizas, títulos y registros de cuentas— organizados, actualizados y accesibles para las personas correctas en el momento oportuno.',
     metaDescription:
-      'Organización patrimonial y documental, registros seguros y orientación sobre bóvedas digitales. Sepa dónde está todo y quién tiene acceso.',
+      'Organización patrimonial y documental y una bóveda segura de documentos familiares. Sepa dónde está todo y quién tiene acceso.',
     whatItIs: [
       'Creamos un registro bien estructurado de sus documentos importantes y de la información que su familia y asesores necesitarían en una emergencia.',
-      'Le orientamos para elegir y configurar una bóveda digital segura, definimos quién debe tener acceso y la mantenemos al día a medida que cambia su vida. No redactamos documentos legales; trabajamos con su abogado.',
+      'Configuramos y mantenemos una bóveda segura de documentos familiares para sus documentos esenciales, acordamos quién debe tener acceso y la mantenemos al día a medida que cambia su vida. No redactamos documentos legales; trabajamos con su abogado.',
     ],
     whoItsFor: [
       'Familias que tienen un plan sucesorio pero no saben dónde está cada documento',
@@ -109,7 +110,7 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Inventario de documentos legales, de propiedades, de seguros y financieros clave',
-      'Orientación para elegir y configurar una bóveda digital segura',
+      'Configuración y mantenimiento continuo de una bóveda segura de documentos familiares',
       'Un plan de acceso acordado con usted y con su abogado',
       'Un resumen de información de emergencia para familiares designados',
       'Recordatorios anuales de los documentos que deben actualizarse',
@@ -117,7 +118,7 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     howItWorks: [
       { title: 'Inventariar', body: 'Localizamos y catalogamos lo que existe hoy, y anotamos lo que falta.' },
-      { title: 'Organizar', body: 'Establecemos una estructura segura y lógica, y acordamos quién puede ver qué.' },
+      { title: 'Organizar', body: 'Organizamos su bóveda de documentos familiares con una estructura lógica y acordamos quién puede ver qué.' },
       { title: 'Mantener', body: 'Mantenemos los registros al día y proponemos revisiones cuando cambian las circunstancias.' },
     ],
   },
@@ -215,12 +216,12 @@ export const services: Record<ServiceSlug, ServiceText> = {
   'elder-family-financial-care': {
     title: 'Cuidado financiero de adultos mayores y familiares',
     summary:
-      'Apoyo respetuoso y cercano para padres mayores y familiares —facturas, beneficios, costos de cuidado y trámites—, con visibilidad clara para quienes los cuidan.',
+      'Apoyo respetuoso y cercano para padres mayores y familiares —facturas, beneficios, costos de cuidado, reclamaciones médicas y trámites— que les ayuda a mantener su independencia sin trasladar la carga a sus hijos adultos.',
     metaDescription:
-      'Cuidado financiero de adultos mayores: apoyo a padres mayores con facturas, beneficios, costos de cuidado y trámites, con visibilidad para la familia.',
+      'Cuidado financiero de adultos mayores: facturas, vigilancia de fraudes, reclamaciones médicas y trámites, preservando su independencia sin sobrecargar a la familia.',
     whatItIs: [
       'Cuando un padre o familiar necesita ayuda con sus finanzas, las familias suelen enfrentar distancia, falta de tiempo y conversaciones difíciles. Intervenimos con cuidado y con dignidad.',
-      'Gestionamos las finanzas cotidianas, vigilamos fraudes y actividad inusual, organizamos los costos de cuidado y mantenemos informados a los familiares designados, siempre dentro de la autoridad debidamente otorgada.',
+      'Gestionamos las finanzas cotidianas, vigilamos fraudes y estafas, señalamos la actividad inusual, ponemos en orden las facturas médicas y mantenemos informados a los familiares designados, siempre dentro de la autoridad debidamente otorgada. Los padres siguen al frente de su propia vida, y sus hijos ganan tranquilidad en lugar de un segundo trabajo.',
     ],
     whoItsFor: [
       'Hijos adultos que apoyan a un padre a distancia',
@@ -229,8 +230,9 @@ export const services: Record<ServiceSlug, ServiceText> = {
     ],
     included: [
       'Pago de facturas y supervisión de cuentas del familiar',
-      'Vigilancia de transacciones inusuales y fraudes comunes',
+      'Vigilancia de fraudes y estafas, con aviso inmediato de cualquier actividad inusual',
       'Organización de documentos médicos, de cuidado y de beneficios',
+      'Seguimiento de facturas médicas y reclamaciones al seguro',
       'Coordinación de la facturación con proveedores de cuidado',
       'Actualizaciones periódicas a los familiares designados',
       'Coordinación con el abogado de la familia sobre documentos de representación',
@@ -239,6 +241,66 @@ export const services: Record<ServiceSlug, ServiceText> = {
       { title: 'Escuchar', body: 'Nos reunimos con la familia y, cuando es posible, con la persona a quien apoyaremos.' },
       { title: 'Establecer', body: 'Confirmamos la autoridad adecuada y acordamos cómo se compartirán las novedades.' },
       { title: 'Cuidar', body: 'Nos ocupamos del día a día y mantenemos a todos debidamente informados.' },
+    ],
+  },
+
+  'medical-bill-claim-advocacy': {
+    title: 'Gestión de facturas médicas y reclamaciones',
+    summary:
+      'Revisamos las facturas médicas frente a lo que su aseguradora indica que usted debe, detectamos errores y damos seguimiento con proveedores y aseguradoras hasta resolver cada reclamación, para que no sea usted quien espere al teléfono.',
+    metaDescription:
+      'Gestión de facturas médicas y reclamaciones al seguro: facturas cotejadas con la aseguradora, errores detectados y seguimiento de reclamaciones y apelaciones.',
+    whatItIs: [
+      'La facturación médica es confusa incluso cuando todo sale bien. Llegan cobros de varios proveedores, las aseguradoras explican los beneficios con su propio lenguaje y los errores son frecuentes. Lo organizamos todo y nos aseguramos de que usted pague solo lo que realmente debe.',
+      'Con su autorización por escrito, hablamos con proveedores y aseguradoras en su nombre, damos seguimiento a cada reclamación abierta y preparamos la documentación de apelación cuando se rechaza una reclamación. No ofrecemos asesoría legal ni médica y no podemos garantizar el resultado de ninguna reclamación o apelación.',
+    ],
+    whoItsFor: [
+      'Familias que enfrentan una hospitalización, una cirugía o un tratamiento continuo',
+      'Padres mayores atendidos por varios proveedores',
+      'Profesionales ocupados sin tiempo para disputar facturas o esperar al teléfono',
+    ],
+    included: [
+      'Cotejo de cada factura médica con la explicación de beneficios de su aseguradora',
+      'Detección de cargos duplicados, errores de facturación y cobros fuera de la red',
+      'Llamadas y cartas de seguimiento con proveedores y aseguradoras',
+      'Seguimiento de cada reclamación abierta hasta su resolución',
+      'Preparación de la documentación de apelación para reclamaciones rechazadas',
+      'Pago de los saldos confirmados según las reglas de aprobación que usted defina',
+    ],
+    howItWorks: [
+      { title: 'Reunir', body: 'Recopilamos facturas, estados del seguro y las autorizaciones necesarias para actuar en su nombre.' },
+      { title: 'Revisar', body: 'Comparamos lo facturado, lo cubierto y lo adeudado, y anotamos todo lo que parezca incorrecto.' },
+      { title: 'Resolver', body: 'Damos seguimiento hasta cerrar cada reclamación y pagamos solo lo que corresponde.' },
+    ],
+  },
+
+  'life-transition-support': {
+    title: 'Apoyo en transiciones de vida',
+    summary:
+      'Organización financiera serena y paso a paso tras la pérdida del cónyuge, un divorcio o una herencia, cuando hay mucho que atender y poca energía para hacerlo.',
+    metaDescription:
+      'Apoyo en transiciones de vida tras la viudez, un divorcio o una herencia: inventario de cuentas, reclamaciones y trámites organizados paso a paso con su abogado.',
+    whatItIs: [
+      'Los grandes cambios de vida llegan acompañados de una ola de trámites: cuentas que localizar, beneficios y pólizas que reclamar, títulos que cambiar y plazos que no esperan. Todo ello llega justo cuando menos fuerzas se tienen para enfrentarlo.',
+      'Ponemos orden con delicadeza y a su ritmo: un inventario claro, una lista de pasos y un calendario de vencimientos, coordinados con su abogado, su contador (CPA) y su gestor patrimonial. No ofrecemos asesoría legal, fiscal ni de inversiones; nos aseguramos de que nada se pase por alto mientras usted se toma el tiempo que necesita.',
+    ],
+    whoItsFor: [
+      'Cónyuges sobrevivientes que asumen las finanzas que antes gestionaba su pareja',
+      'Personas que separan sus finanzas durante o después de un divorcio',
+      'Herederos y albaceas que reciben o liquidan una herencia',
+    ],
+    included: [
+      'Inventario de cuentas, pólizas, deudas y facturas recurrentes',
+      'Una lista de pasos y un calendario de plazos',
+      'Ayuda para tramitar reclamaciones de seguros de vida, pensiones y beneficios',
+      'Coordinación con su abogado de los cambios de titularidad y de beneficiarios',
+      'Pago ininterrumpido de facturas para que nada venza durante la transición',
+      'Registros organizados para su abogado, su contador (CPA) y su gestor patrimonial',
+    ],
+    howItWorks: [
+      { title: 'Estabilizar', body: 'Nos aseguramos de que las facturas esenciales se paguen y nada urgente se pase por alto.' },
+      { title: 'Inventariar', body: 'Localizamos y registramos cada cuenta, póliza y obligación.' },
+      { title: 'Resolver', body: 'Avanzamos por la lista con sus asesores, un paso a la vez.' },
     ],
   },
 

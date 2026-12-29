@@ -3,11 +3,11 @@
     "siteDescription": "Administración financiera y servicios de concierge con total discreción para personas de alto patrimonio, familias, ejecutivos y empresarios en todo Estados Unidos.",
     "home": {
       "title": "Servicios privados de concierge financiero",
-      "description": "Sus finanzas, en buenas manos y con total privacidad. Pago de facturas, flujo de efectivo, coordinación fiscal, organización documental y coordinación con sus asesores."
+      "description": "Sus finanzas, en buenas manos y con total privacidad. Pago de facturas, flujo de efectivo, coordinación fiscal, reclamaciones médicas, organización documental y coordinación con sus asesores."
     },
     "services": {
       "title": "Servicios",
-      "description": "Diez áreas de administración financiera discreta, desde el pago de facturas y el flujo de efectivo hasta la organización patrimonial y la coordinación con sus asesores."
+      "description": "Doce áreas de administración financiera discreta, desde el pago de facturas y el flujo de efectivo hasta las reclamaciones médicas, las transiciones de vida y la coordinación con sus asesores."
     },
     "about": {
       "title": "Nosotros",
@@ -28,6 +28,10 @@
     "contact": {
       "title": "Agende una consulta",
       "description": "Solicite una consulta confidencial y sin compromiso con METRON Private Services."
+    },
+    "partners": {
+      "title": "Para profesionales",
+      "description": "Cómo METRON Private Services colabora con abogados de sucesiones y de adultos mayores, contadores (CPA), asesores patrimoniales y gestores de cuidado para apoyar a sus clientes."
     }
   },
   "nav": {
@@ -46,7 +50,8 @@
     "skip": "Saltar al contenido principal",
     "privacy": "Política de privacidad",
     "terms": "Términos de uso",
-    "disclosures": "Divulgaciones"
+    "disclosures": "Divulgaciones",
+    "partners": "Para profesionales"
   },
   "common": {
     "learnMore": "Más información",
@@ -66,8 +71,8 @@
     },
     "whoWeServe": {
       "eyebrow": "A quién servimos",
-      "title": "Para quienes su tiempo es su activo más valioso",
-      "intro": "Nuestros clientes han construido vidas plenas y complejas. Nosotros nos aseguramos de que la administración detrás de ellas funcione sin contratiempos."
+      "title": "Un apoyo pensado para su etapa de vida",
+      "intro": "Ya sea que le falte tiempo, cuide de uno de sus padres o atraviese un cambio importante, nos encargamos de la administración financiera por usted."
     },
     "services": {
       "eyebrow": "Servicios",
@@ -126,7 +131,11 @@
     "valuesTitle": "Lo que nos guía",
     "teamEyebrow": "Equipo",
     "teamTitle": "Las personas con quienes trabajará",
-    "teamNote": "Los perfiles del equipo son marcadores de posición."
+    "teamNote": "Los perfiles del equipo son marcadores de posición.",
+    "partnersEyebrow": "Para profesionales",
+    "partnersTitle": "Trabajamos junto a sus asesores",
+    "partnersBody": "Muchos clientes llegan a nosotros a través de los abogados, contadores (CPA), asesores patrimoniales y gestores de cuidado que ya los asesoran. Apoyamos su trabajo y nunca lo sustituimos.",
+    "partnersLink": "Cómo trabajamos con profesionales"
   },
   "howItWorks": {
     "eyebrow": "Cómo funciona",
@@ -224,5 +233,19 @@
     "title": "No pudimos encontrar esta página",
     "body": "Es posible que la página que busca se haya movido. Regrese a la página de inicio.",
     "home": "Volver al inicio"
+  },
+  "partners": {
+    "eyebrow": "Para profesionales",
+    "title": "Un aliado de confianza para los profesionales en quienes confían sus clientes",
+    "intro": "Abogados, contadores, asesores patrimoniales y gestores de cuidado suelen ver a clientes que luchan con una administración financiera que no forma parte de su función. Nosotros nos encargamos de ella con cuidado, con confidencialidad y sin interferir en su trabajo.",
+    "groupsTitle": "Con quiénes trabajamos",
+    "principlesEyebrow": "Cómo trabajamos con usted",
+    "principlesTitle": "Funciones claras, discreción absoluta",
+    "cta": {
+      "eyebrow": "Inicie una conversación",
+      "title": "Hablemos de cómo podemos apoyar a sus clientes.",
+      "body": "Con gusto le explicaremos cómo trabajamos y cómo se gestionaría una presentación. No se necesitan datos de clientes para una primera conversación.",
+      "button": "Contáctenos"
+    }
   }
 }

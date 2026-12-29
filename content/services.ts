@@ -25,7 +25,7 @@ export const servicesBase: ServiceBase[] = [
   {
     slug: 'estate-document-organization',
     icon: 'vault',
-    related: ['advisor-coordination', 'insurance-review', 'elder-family-financial-care'],
+    related: ['advisor-coordination', 'life-transition-support', 'elder-family-financial-care'],
   },
   {
     slug: 'insurance-review',
@@ -45,7 +45,17 @@ export const servicesBase: ServiceBase[] = [
   {
     slug: 'elder-family-financial-care',
     icon: 'family',
-    related: ['bill-pay-household-management', 'estate-document-organization', 'advisor-coordination'],
+    related: ['medical-bill-claim-advocacy', 'bill-pay-household-management', 'estate-document-organization'],
+  },
+  {
+    slug: 'medical-bill-claim-advocacy',
+    icon: 'medical',
+    related: ['elder-family-financial-care', 'insurance-review', 'bill-pay-household-management'],
+  },
+  {
+    slug: 'life-transition-support',
+    icon: 'signpost',
+    related: ['estate-document-organization', 'advisor-coordination', 'cash-flow-budgeting'],
   },
   {
     slug: 'business-owner-executive-support',

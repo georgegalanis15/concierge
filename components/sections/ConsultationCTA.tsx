@@ -4,8 +4,9 @@ import { ButtonLink } from '@/components/ui/ButtonLink';
 import { ArchOrnament } from '@/components/ui/Ornament';
 import type { AppLocale } from '@/i18n/routing';
 
-export async function ConsultationCTA({ locale }: { locale: AppLocale }) {
-  const t = await getTranslations({ locale, namespace: 'cta' });
+/** Closing call to action. `namespace` picks the wording: the default client version, or the For Professionals one. */
+export async function ConsultationCTA({ locale, namespace = 'cta' }: { locale: AppLocale; namespace?: 'cta' | 'partners.cta' }) {
+  const t = await getTranslations({ locale, namespace });
   return (
     <section aria-labelledby="cta-title" className="py-20 sm:py-28">
       <Container>

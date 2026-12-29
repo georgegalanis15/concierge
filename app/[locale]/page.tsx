@@ -9,6 +9,7 @@ import { ArrowLink } from '@/components/ui/ButtonLink';
 import { Accordion } from '@/components/ui/Accordion';
 import { Hero } from '@/components/sections/Hero';
 import { ServiceCard } from '@/components/sections/ServiceCard';
+import { ServiceLinks } from '@/components/sections/ServiceLinks';
 import { ProcessSteps } from '@/components/sections/ProcessSteps';
 import { TrustPoints } from '@/components/sections/TrustPoints';
 import { Testimonials } from '@/components/sections/Testimonials';
@@ -42,9 +43,10 @@ export default async function HomePage({ params }: Props) {
           <SectionHeading id="who-title" eyebrow={t('whoWeServe.eyebrow')} title={t('whoWeServe.title')} intro={t('whoWeServe.intro')} />
           <ul className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {company.audiences.map((a) => (
-              <li key={a.title} className="reveal border-t border-bronze-500/60 pt-6">
+              <li key={a.title} className="reveal flex flex-col border-t border-bronze-500/60 pt-6">
                 <h3 className="text-2xl">{a.title}</h3>
                 <p className="mt-3 leading-relaxed text-muted">{a.body}</p>
+                <ServiceLinks locale={locale} slugs={a.services} className="mt-6" />
               </li>
             ))}
           </ul>

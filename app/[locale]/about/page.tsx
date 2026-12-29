@@ -5,6 +5,7 @@ import { getContent } from '@/content';
 import { pageMetadata } from '@/lib/seo';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
+import { ArrowLink } from '@/components/ui/ButtonLink';
 import { PageHeader } from '@/components/sections/PageHeader';
 import { ConsultationCTA } from '@/components/sections/ConsultationCTA';
 import { asLocale } from '@/i18n/routing';
@@ -87,6 +88,17 @@ export default async function AboutPage({ params }: Props) {
               </li>
             ))}
           </ul>
+        </Container>
+      </section>
+
+      <section aria-labelledby="partners-title" className="border-t border-navy-900/10 bg-ivory-50 py-16 sm:py-20">
+        <Container className="grid gap-8 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <SectionHeading id="partners-title" eyebrow={t('partnersEyebrow')} title={t('partnersTitle')} intro={t('partnersBody')} />
+          </div>
+          <div className="lg:col-span-4 lg:justify-self-end">
+            <ArrowLink href="/partners">{t('partnersLink')}</ArrowLink>
+          </div>
         </Container>
       </section>
 

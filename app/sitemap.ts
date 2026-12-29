@@ -9,6 +9,7 @@ const staticPaths = [
   '/about',
   '/how-it-works',
   '/engagement-options',
+  '/partners',
   '/faq',
   '/contact',
   '/legal/privacy',

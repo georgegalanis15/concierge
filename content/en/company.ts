@@ -24,20 +24,24 @@ export const company: CompanyContent = {
   ],
   audiences: [
     {
-      title: 'Private individuals',
-      body: 'People who would rather spend their time on anything other than paperwork, statements and payment schedules.',
+      title: 'Executives & founders',
+      body: 'Dual-income professionals, executives and founders with little time to spare. Reclaim hours every month and never miss a household bill or tax deadline.',
+      services: ['business-owner-executive-support', 'bill-pay-household-management', 'tax-preparation-coordination'],
     },
     {
-      title: 'Families',
-      body: 'Multi-home, multi-generation households that need one calm, organized center for their financial life.',
+      title: 'Multi-home families',
+      body: 'Households with several properties, household staff and many policies, run from one calm, organized center.',
+      services: ['real-estate-property-finance', 'bill-pay-household-management', 'insurance-review'],
     },
     {
-      title: 'Executives',
-      body: 'Leaders with complex compensation and demanding schedules who need their personal finances to simply run.',
+      title: 'Aging parents & their families',
+      body: 'Support that helps parents stay independent — watching for fraud and sorting out medical bills — without placing the burden on their adult children.',
+      services: ['elder-family-financial-care', 'medical-bill-claim-advocacy', 'estate-document-organization'],
     },
     {
-      title: 'Business owners',
-      body: 'Founders and owners who want clean separation — and smooth coordination — between business and personal finances.',
+      title: 'Life transitions',
+      body: 'After the loss of a spouse, a divorce or an inheritance: calm, step-by-step financial organization at a time when everything feels like too much.',
+      services: ['life-transition-support', 'estate-document-organization', 'advisor-coordination'],
     },
   ],
   trustPoints: [

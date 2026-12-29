@@ -43,7 +43,8 @@ content/
   types.ts           The shape every content file must follow (and the list of service slugs)
   en/                English
     services.ts        Text for each service page
-    company.ts         Philosophy, values, who we serve, trust points, footer disclaimer, hours, location
+    company.ts         Philosophy, values, who we serve (with linked services), trust points, footer disclaimer, hours, location
+    partners.ts        For Professionals page (/partners): referral partner types and how we work with them
     faqs.ts            FAQ groups and questions (featured: true → shown on the home page)
     people.ts          Team bios and testimonials (placeholders)
     engagement.ts      Engagement tiers (Essential / Private) and the 4-step process
@@ -111,6 +112,8 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 
 - [ ] `content/site.ts`: email address and phone number
 - [ ] `content/*/company.ts`: hours, credentials/memberships line, and confirm every trust statement matches your actual practices
+- [ ] `content/*/partners.ts`: confirm the For Professionals page reflects how you will actually work with referral partners (including "we neither pay nor accept referral fees")
+- [ ] Service claims to back up with real processes before launch: the secure family records vault (which provider), vendor negotiation, household payroll provider, and written authorizations for medical claim advocacy
 - [ ] Footer disclaimer wording (`content/*/company.ts` → `disclaimer`): **for your review**
 - [ ] `content/*/people.ts`: team names, roles, bios (and photos), and real, approved testimonials (or remove the section)
 - [ ] `content/*/legal.ts`: all legal text: **for attorney review**

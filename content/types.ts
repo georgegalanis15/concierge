@@ -12,6 +12,8 @@ export const serviceSlugs = [
   'real-estate-property-finance',
   'major-purchase-concierge',
   'elder-family-financial-care',
+  'medical-bill-claim-advocacy',
+  'life-transition-support',
   'business-owner-executive-support',
   'advisor-coordination',
 ] as const;
@@ -27,6 +29,8 @@ export type IconName =
   | 'property'
   | 'key'
   | 'family'
+  | 'medical'
+  | 'signpost'
   | 'briefcase'
   | 'network';
 
@@ -109,16 +113,38 @@ export interface TitledText {
   body: string;
 }
 
+/** A group of people we serve, with the services most relevant to them (linked on the page). */
+export interface Audience extends TitledText {
+  services: ServiceSlug[];
+}
+
 export interface CompanyContent {
   philosophy: string[];
   values: TitledText[];
-  audiences: TitledText[];
+  audiences: Audience[];
   trustPoints: TitledText[];
   credentialsPlaceholder: string;
   /** Footer disclaimer — FOR CLIENT REVIEW before launch. */
   disclaimer: string;
   hours: string;
   location: string;
+}
+
+/** A type of professional who refers clients to us (For Professionals page). */
+export interface PartnerGroup {
+  id: string;
+  title: string;
+  /** The situation this professional's clients are often in. */
+  challenge: string;
+  /** How we help. */
+  help: string;
+  points: string[];
+  services: ServiceSlug[];
+}
+
+export interface PartnersContent {
+  groups: PartnerGroup[];
+  principles: TitledText[];
 }
 
 export interface LegalDocument {
@@ -142,5 +168,6 @@ export interface LocaleContent {
   engagement: EngagementContent;
   process: ProcessStep[];
   company: CompanyContent;
+  partners: PartnersContent;
   legal: LegalContent;
 }
