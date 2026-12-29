@@ -15,5 +15,5 @@ export const site = {
    * While true, the site shows small "Draft — for review" labels next to placeholder legal
    * and disclaimer text. Set to false once your attorney has approved the final wording.
    */
-  showReviewMarkers: true,
+  showReviewMarkers: false,
 } as const;

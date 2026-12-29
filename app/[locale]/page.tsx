@@ -12,7 +12,6 @@ import { ServiceCard } from '@/components/sections/ServiceCard';
 import { ServiceLinks } from '@/components/sections/ServiceLinks';
 import { ProcessSteps } from '@/components/sections/ProcessSteps';
 import { TrustPoints } from '@/components/sections/TrustPoints';
-import { Testimonials } from '@/components/sections/Testimonials';
 import { ConsultationCTA } from '@/components/sections/ConsultationCTA';
 import { asLocale } from '@/i18n/routing';
 
@@ -29,7 +28,7 @@ export default async function HomePage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'home' });
   const common = await getTranslations({ locale, namespace: 'common' });
-  const { company, faqs, process, testimonials } = getContent(locale);
+  const { company, faqs, process } = getContent(locale);
   const services = getServices(locale);
   const featuredFaqs = faqs.flatMap((g) => g.items).filter((i) => i.featured).slice(0, 4);
 
@@ -90,21 +89,6 @@ export default async function HomePage({ params }: Props) {
         <Container>
           <SectionHeading id="trust-title" eyebrow={t('trust.eyebrow')} title={t('trust.title')} intro={t('trust.intro')} />
           <TrustPoints points={company.trustPoints} credentialsPlaceholder={company.credentialsPlaceholder} />
-        </Container>
-      </section>
-
-      {/* Testimonials (placeholders) */}
-      <section aria-labelledby="testimonials-title" className="bg-ivory-200 py-20 sm:py-28">
-        <Container>
-          <SectionHeading
-            id="testimonials-title"
-            eyebrow={t('testimonials.eyebrow')}
-            title={t('testimonials.title')}
-            intro={t('testimonials.note')}
-          />
-          <div className="mt-14">
-            <Testimonials items={testimonials} />
-          </div>
         </Container>
       </section>
 

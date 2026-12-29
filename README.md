@@ -46,7 +46,7 @@ content/
     company.ts         Philosophy, values, who we serve (with linked services), trust points, footer disclaimer, hours, location
     partners.ts        For Professionals page (/partners): referral partner types and how we work with them
     faqs.ts            FAQ groups and questions (featured: true → shown on the home page)
-    people.ts          Team bios and testimonials (placeholders)
+    people.ts          Team bios and testimonials (placeholders, not shown on the site at the moment)
     engagement.ts      Engagement tiers (Essential / Private) and the 4-step process
     legal.ts           Privacy Policy, Terms of Use, Disclosures (placeholders)
   es/                Spanish — same files, same structure
@@ -58,8 +58,7 @@ messages/
 
 - Edit the English file and the Spanish file together. TypeScript will refuse to build if one language is missing a field or a service, so it is hard to forget one.
 - **Adding a service:** add its slug to `serviceSlugs` in `content/types.ts`, add an entry in `content/services.ts`, then add its text in `content/en/services.ts` and `content/es/services.ts`. A new page appears at `/services/<slug>` automatically, and it is added to the sitemap, footer and contact form.
-- **Team photos:** put the image in `/public/team/` and add `photo: '/team/name.jpg'` to the person in `people.ts`. It is shown with `next/image`.
-- **Review markers:** while `showReviewMarkers` in `content/site.ts` is `true`, the footer disclaimer shows a "Draft — for review" label. Set it to `false` after approval. (Legal pages always show their attorney-review banner until you remove it in `components/sections/LegalPage.tsx`.)
+- **Review markers:** `showReviewMarkers` in `content/site.ts` is now `false`, so the footer disclaimer no longer shows the "Draft — for review" label. Set it to `true` to bring the label back. (Legal pages always show their attorney-review banner until you remove it in `components/sections/LegalPage.tsx`.)
 
 ---
 
@@ -115,7 +114,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - [ ] `content/*/partners.ts`: confirm the For Professionals page reflects how you will actually work with referral partners (including "we neither pay nor accept referral fees")
 - [ ] Service claims to back up with real processes before launch: the secure family records vault (which provider), vendor negotiation, household payroll provider, and written authorizations for medical claim advocacy
 - [ ] Footer disclaimer wording (`content/*/company.ts` → `disclaimer`): **for your review**
-- [ ] `content/*/people.ts`: team names, roles, bios (and photos), and real, approved testimonials (or remove the section)
+- [ ] Team (About page) and client testimonials (home page) sections have been removed. To bring them back with real, approved content, fill in `content/*/people.ts` and restore the sections from git history
 - [ ] `content/*/legal.ts`: all legal text: **for attorney review**
 - [ ] Site URL: on Vercel it follows your production domain automatically (currently https://metronpfs.vercel.app); elsewhere set `NEXT_PUBLIC_SITE_URL`
 - [ ] Spanish copy reviewed by a native speaker

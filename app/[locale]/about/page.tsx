@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getContent } from '@/content';
 import { site } from '@/content/site';
@@ -28,7 +27,7 @@ export default async function AboutPage({ params }: Props) {
   const locale = asLocale((await params).locale);
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'about' });
-  const { company, team } = getContent(locale);
+  const { company } = getContent(locale);
 
   return (
     <>
@@ -86,37 +85,6 @@ export default async function AboutPage({ params }: Props) {
                 </span>
                 <h3 className="mt-3 text-3xl">{v.title}</h3>
                 <p className="mt-4 leading-relaxed text-ivory-100/75">{v.body}</p>
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </section>
-
-      <section aria-labelledby="team-title" className="py-20 sm:py-28">
-        <Container>
-          <SectionHeading id="team-title" eyebrow={t('teamEyebrow')} title={t('teamTitle')} intro={t('teamNote')} />
-          <ul className="mt-14 grid gap-8 md:grid-cols-3">
-            {team.map((m, i) => (
-              <li key={i} className="reveal border border-dashed border-navy-900/25 bg-ivory-50 p-8">
-                {m.photo ? (
-                  <Image
-                    src={m.photo}
-                    alt={m.name}
-                    width={160}
-                    height={160}
-                    className="size-24 rounded-full object-cover grayscale-[20%]"
-                  />
-                ) : (
-                  <div
-                    aria-hidden="true"
-                    className="flex size-24 items-center justify-center rounded-full border border-bronze-500/60 bg-ivory-200 font-serif text-3xl text-bronze-700"
-                  >
-                    {m.initials}
-                  </div>
-                )}
-                <h3 className="mt-6 text-2xl">{m.name}</h3>
-                <p className="mt-1 text-sm font-medium tracking-wide text-bronze-700">{m.role}</p>
-                <p className="mt-4 text-sm leading-relaxed text-muted">{m.bio}</p>
               </li>
             ))}
           </ul>
