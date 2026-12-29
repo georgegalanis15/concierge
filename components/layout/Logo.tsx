@@ -18,7 +18,7 @@ export function ArchMark({ className, accent = 'light' }: { className?: string; 
   );
 }
 
-/** Logo lockup: Arch mark, bronze rule, then the "Clearbook / Private Services" wordmark. */
+/** Logo lockup: Arch mark, bronze rule, then the "METRON / Private Services" wordmark. */
 export function Logo({
   className,
   onClick,
@@ -33,7 +33,7 @@ export function Logo({
       <ArchMark accent={onDark ? 'dark' : 'light'} className="h-10 w-auto shrink-0" />
       <span aria-hidden="true" className={cn('w-px self-stretch', onDark ? 'bg-bronze-400/80' : 'bg-bronze-500/80')} />
       <span className="flex flex-col leading-none">
-        <span className="font-serif text-[1.625rem] tracking-[-0.01em]">{site.shortName}</span>
+        <span className="font-serif text-[1.55rem] tracking-[0.1em]">{site.shortName}</span>
         <span className="mt-1 text-[0.62rem] font-medium tracking-[0.3em] whitespace-nowrap uppercase opacity-70">
           Private Services
         </span>

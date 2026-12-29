@@ -1,4 +1,4 @@
-# Clearbook Private Services — marketing website
+# METRON Private Services — marketing website
 
 A bilingual (English / Spanish) marketing site for a private financial concierge firm.
 Built with **Next.js (App Router) + TypeScript + Tailwind CSS v4**, **next-intl** for translations and **zod** for form validation.
@@ -117,4 +117,4 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - [ ] `NEXT_PUBLIC_SITE_URL` set to your real domain
 - [ ] Spanish copy reviewed by a native speaker
 - [ ] Email provider connected (section 3)
-- [ ] Trademark clearance for the name "Clearbook" by a trademark attorney before launch (a near-identical CLEARBOOKS mark is registered for accounting services)
+- [ ] Trademark clearance for the name "METRON" by a trademark attorney before launch (a first-pass USPTO search in Dec 2026 found about 12 live METRON marks, all in software, industrial and other non-financial fields, none for financial or business services), plus domain and state business-name checks

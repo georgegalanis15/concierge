@@ -3,8 +3,8 @@
  * Replace every value marked PLACEHOLDER before launch.
  */
 export const site = {
-  name: 'Clearbook Private Services',
-  shortName: 'Clearbook',
+  name: 'METRON Private Services',
+  shortName: 'METRON',
 
   // PLACEHOLDER contact details
   email: 'hello@example.com',

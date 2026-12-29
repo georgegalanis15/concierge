@@ -11,7 +11,7 @@
     },
     "about": {
       "title": "Nosotros",
-      "description": "Nuestra filosofía, nuestros valores —discreción, mentalidad fiduciaria y capacidad de respuesta— y el equipo de Clearbook Private Services."
+      "description": "Nuestra filosofía, nuestros valores —discreción, mentalidad fiduciaria y capacidad de respuesta— y el equipo de METRON Private Services."
     },
     "howItWorks": {
       "title": "Cómo funciona",
@@ -27,7 +27,7 @@
     },
     "contact": {
       "title": "Agende una consulta",
-      "description": "Solicite una consulta confidencial y sin compromiso con Clearbook Private Services."
+      "description": "Solicite una consulta confidencial y sin compromiso con METRON Private Services."
     }
   },
   "nav": {
@@ -60,7 +60,7 @@
     "hero": {
       "eyebrow": "Concierge financiero privado",
       "title": "Sus finanzas, en buenas manos. Con total privacidad.",
-      "subtitle": "Clearbook se encarga de la gestión cotidiana de su vida financiera —facturas, flujo de efectivo, documentos, plazos y los asesores que lo rodean— con precisión serena y absoluta discreción.",
+      "subtitle": "METRON se encarga de la gestión cotidiana de su vida financiera —facturas, flujo de efectivo, documentos, plazos y los asesores que lo rodean— con precisión serena y absoluta discreción.",
       "primary": "Agende una consulta",
       "secondary": "Conozca nuestros servicios"
     },
@@ -117,7 +117,7 @@
     "allServices": "Todos los servicios"
   },
   "about": {
-    "eyebrow": "Sobre Clearbook",
+    "eyebrow": "Sobre METRON",
     "title": "Competencia serena, a su servicio",
     "intro": "Somos una firma privada de concierge financiero. Nos ocupamos de los detalles para que usted, y las personas que le importan, no tengan que hacerlo.",
     "philosophyEyebrow": "Filosofía",

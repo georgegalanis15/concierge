@@ -5,7 +5,7 @@ import { site } from '../site';
 export const company: CompanyContent = {
   philosophy: [
     'Wealth brings opportunity, and it also brings administration: accounts, properties, policies, deadlines and people to coordinate. Left unattended, that administration quietly consumes the time and attention it was meant to protect.',
-    'Clearbook exists to carry that weight with care. We work in the background, keep things in order, and bring you only what genuinely needs your judgment. Our measure of success is simple: fewer things on your mind.',
+    'METRON exists to carry that weight with care. We work in the background, keep things in order, and bring you only what genuinely needs your judgment. Our measure of success is simple: fewer things on your mind.',
     'We are deliberately not an investment firm, a tax practice or a law firm. That independence lets us sit beside your trusted advisors, not compete with them — and focus entirely on keeping your financial life running well.',
   ],
   values: [

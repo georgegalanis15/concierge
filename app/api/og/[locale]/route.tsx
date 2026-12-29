@@ -77,7 +77,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ loc
           </svg>
           <div style={{ width: 1, height: 72, background: '#c4a57a', margin: '0 26px' }} />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <div style={{ fontFamily: serifFamily, fontSize: 46, letterSpacing: '-0.01em', lineHeight: 1 }}>{site.shortName}</div>
+            <div style={{ fontFamily: serifFamily, fontSize: 44, letterSpacing: '0.1em', lineHeight: 1 }}>{site.shortName}</div>
             <div style={{ fontFamily: sansFamily, fontSize: 16, letterSpacing: '0.3em', color: '#c4a57a', marginTop: 10 }}>
               {TAG.toUpperCase()}
             </div>

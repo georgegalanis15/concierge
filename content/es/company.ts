@@ -5,7 +5,7 @@ import { site } from '../site';
 export const company: CompanyContent = {
   philosophy: [
     'El patrimonio trae oportunidades y también administración: cuentas, propiedades, pólizas, plazos y personas que coordinar. Si nadie la atiende, esa administración consume en silencio el tiempo y la atención que debía proteger.',
-    'Clearbook existe para llevar esa carga con cuidado. Trabajamos en segundo plano, mantenemos todo en orden y le presentamos solo lo que realmente requiere su criterio. Nuestra medida de éxito es sencilla: que usted tenga menos asuntos en mente.',
+    'METRON existe para llevar esa carga con cuidado. Trabajamos en segundo plano, mantenemos todo en orden y le presentamos solo lo que realmente requiere su criterio. Nuestra medida de éxito es sencilla: que usted tenga menos asuntos en mente.',
     'Deliberadamente no somos una firma de inversión, un despacho fiscal ni un bufete de abogados. Esa independencia nos permite trabajar junto a sus asesores de confianza, no competir con ellos, y concentrarnos por completo en que su vida financiera funcione bien.',
   ],
   values: [

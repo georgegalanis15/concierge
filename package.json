@@ -1,5 +1,5 @@
 {
-  "name": "clearbook-private-services",
+  "name": "metron-private-services",
   "version": "1.0.0",
   "private": true,
   "scripts": {
