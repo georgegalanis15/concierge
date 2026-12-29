@@ -2,8 +2,18 @@ import type { Metadata } from 'next';
 import { site } from '@/content/site';
 import { routing } from '@/i18n/routing';
 
-/** Public site URL, from NEXT_PUBLIC_SITE_URL (no trailing slash). */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.example.com').replace(/\/+$/, '');
+/**
+ * Public site URL (no trailing slash), used for canonical URLs, hreflang, Open Graph, sitemap and JSON-LD.
+ * 1. NEXT_PUBLIC_SITE_URL, when set.
+ * 2. On Vercel, the project's production domain (VERCEL_PROJECT_PRODUCTION_URL, set automatically:
+ *    the custom domain once one is added, otherwise the *.vercel.app address).
+ * 3. A placeholder, so local builds still work.
+ */
+const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (vercelProductionUrl ? `https://${vercelProductionUrl}` : 'https://www.example.com')
+).replace(/\/+$/, '');
 
 /** Path for a locale, honoring the "as-needed" prefix (English has no prefix). */
 export function localePath(locale: string, path = '/'): string {

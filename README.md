@@ -20,7 +20,7 @@ npm run dev
 
 Open http://localhost:3000 (Spanish: http://localhost:3000/es).
 
-Optional: copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` to your real domain.
+Optional: copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` to your real domain. (On Vercel you can skip it: see section 4.)
 
 | Command             | What it does                         |
 | ------------------- | ------------------------------------ |
@@ -85,7 +85,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 
 1. Push this folder to a GitHub repository.
 2. In Vercel: **Add New → Project → Import** the repository. The framework preset is detected as **Next.js**; leave the build settings at their defaults.
-3. Under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` = `https://your-domain.com`.
+3. Optional: under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` = `https://your-domain.com`. If you leave it out, the site uses the production domain Vercel provides automatically (`VERCEL_PROJECT_PRODUCTION_URL`): your custom domain once you add one, otherwise the `*.vercel.app` address.
 4. Deploy. Every push to the main branch redeploys automatically.
 
 ### Netlify
@@ -99,7 +99,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 
 - Per-page titles, descriptions, canonical URLs and `hreflang` alternates (`lib/seo.ts`).
 - Open Graph / Twitter tags with a generated sharing image per language (`app/api/og/[locale]/route.tsx`).
-- `sitemap.xml` (`app/sitemap.ts`) and `robots.txt` (`app/robots.ts`), both using `NEXT_PUBLIC_SITE_URL`.
+- `sitemap.xml` (`app/sitemap.ts`) and `robots.txt` (`app/robots.ts`), both using the site URL from `lib/seo.ts` (`NEXT_PUBLIC_SITE_URL`, or Vercel's production domain when that is not set).
 - JSON-LD: Organization on every page, Service on each service page (`lib/jsonld.ts`).
 - Fonts (Instrument Serif for headings and the logo, Inter for body text) are self-hosted via `next/font`; imagery is inline SVG, so there are no heavy image downloads.
 - Logo (the Arch): `components/layout/Logo.tsx` (header and footer), `app/icon.svg` (favicon), `app/apple-icon.tsx` (iOS home screen), and `public/brand/` (logo and mark as SVG with the lettering outlined, in navy for light backgrounds and `-reversed` for dark ones). Use the `public/brand/` files for print, email signatures and documents.
@@ -117,7 +117,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - [ ] Footer disclaimer wording (`content/*/company.ts` → `disclaimer`): **for your review**
 - [ ] `content/*/people.ts`: team names, roles, bios (and photos), and real, approved testimonials (or remove the section)
 - [ ] `content/*/legal.ts`: all legal text: **for attorney review**
-- [ ] `NEXT_PUBLIC_SITE_URL` set to your real domain
+- [ ] Site URL: on Vercel it follows your production domain automatically (currently https://metronpfs.vercel.app); elsewhere set `NEXT_PUBLIC_SITE_URL`
 - [ ] Spanish copy reviewed by a native speaker
 - [ ] Email provider connected (section 3)
 - [ ] Trademark clearance for the name "METRON" by a trademark attorney before launch (a first-pass USPTO search in Dec 2026 found about 12 live METRON marks, all in software, industrial and other non-financial fields, none for financial or business services), plus domain and state business-name checks
