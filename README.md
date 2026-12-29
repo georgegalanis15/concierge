@@ -110,7 +110,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 ## 6. Placeholders to replace before launch
 
 - [ ] `content/site.ts`: email address and phone number
-- [ ] `content/*/company.ts`: hours, credentials/memberships line, and confirm every trust statement matches your actual practices
+- [ ] `content/*/company.ts`: hours, an optional `credentials` line (real memberships, background checks, bonding, insurance; hidden until you add it), and confirm every trust statement matches your actual practices
 - [ ] `content/*/partners.ts`: confirm the For Professionals page reflects how you will actually work with referral partners (including "we neither pay nor accept referral fees")
 - [ ] Service claims to back up with real processes before launch: the secure family records vault (which provider), vendor negotiation, household payroll provider, and written authorizations for medical claim advocacy
 - [ ] Footer disclaimer wording (`content/*/company.ts` → `disclaimer`): **for your review**

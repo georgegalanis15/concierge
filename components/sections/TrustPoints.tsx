@@ -2,7 +2,7 @@ import type { TitledText } from '@/content/types';
 import { Icon } from '@/components/ui/Icon';
 
 /** Confidentiality commitments, for dark backgrounds. */
-export function TrustPoints({ points, credentialsPlaceholder }: { points: TitledText[]; credentialsPlaceholder: string }) {
+export function TrustPoints({ points, credentials }: { points: TitledText[]; credentials?: string }) {
   return (
     <>
       <ul className="mt-14 grid gap-px overflow-hidden border border-ivory-100/15 bg-ivory-100/15 sm:grid-cols-2">
@@ -14,10 +14,10 @@ export function TrustPoints({ points, credentialsPlaceholder }: { points: Titled
           </li>
         ))}
       </ul>
-      {/* PLACEHOLDER: replace with real memberships/credentials (no invented awards or press logos). */}
-      <p className="mt-8 border border-dashed border-ivory-100/30 px-6 py-5 text-center text-sm text-ivory-100/75">
-        {credentialsPlaceholder}
-      </p>
+      {/* Real memberships/credentials only (no invented awards or press logos). Set `credentials` in content/<locale>/company.ts. */}
+      {credentials && (
+        <p className="mt-8 border border-ivory-100/30 px-6 py-5 text-center text-sm text-ivory-100/75">{credentials}</p>
+      )}
     </>
   );
 }

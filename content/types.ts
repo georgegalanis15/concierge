@@ -129,7 +129,8 @@ export interface CompanyContent {
   values: TitledText[];
   audiences: Audience[];
   trustPoints: TitledText[];
-  credentialsPlaceholder: string;
+  /** Optional line under the trust points (real memberships, background checks, bonding, insurance). Shown only when set. */
+  credentials?: string;
   /** Footer disclaimer — FOR CLIENT REVIEW before launch. */
   disclaimer: string;
   hours: string;

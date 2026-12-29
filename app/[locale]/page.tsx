@@ -88,7 +88,7 @@ export default async function HomePage({ params }: Props) {
       <section aria-labelledby="trust-title" className="on-dark texture-grain bg-navy-900 py-20 text-ivory-50 sm:py-28">
         <Container>
           <SectionHeading id="trust-title" eyebrow={t('trust.eyebrow')} title={t('trust.title')} intro={t('trust.intro')} />
-          <TrustPoints points={company.trustPoints} credentialsPlaceholder={company.credentialsPlaceholder} />
+          <TrustPoints points={company.trustPoints} credentials={company.credentials} />
         </Container>
       </section>
 

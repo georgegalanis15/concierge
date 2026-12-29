@@ -71,8 +71,7 @@ export const company: CompanyContent = {
       body: 'We sell no investments, insurance or financial products, so our only interest is that things are done well.',
     },
   ],
-  credentialsPlaceholder:
-    'Placeholder — professional memberships, background checks, bonding and insurance details to be added here.',
+  // Add `credentials: '…'` here to show real memberships, background checks, bonding or insurance under the trust points.
   disclaimer: `${site.name} provides financial administration and concierge services and is not a registered investment adviser, broker-dealer, CPA firm, or law firm. We do not provide investment, tax, or legal advice.`,
   hours: 'Monday–Friday, 9:00am–6:00pm ET (placeholder)',
   location: 'Serving clients nationwide — fully virtual',

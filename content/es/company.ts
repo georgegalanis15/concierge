@@ -71,8 +71,7 @@ export const company: CompanyContent = {
       body: 'No vendemos inversiones, seguros ni productos financieros; nuestro único interés es que todo se haga bien.',
     },
   ],
-  credentialsPlaceholder:
-    'Marcador de posición: aquí se agregarán membresías profesionales, verificación de antecedentes, fianzas y detalles de seguros.',
+  // Add `credentials: '…'` here to show real memberships, background checks, bonding or insurance under the trust points.
   disclaimer: `${site.name} presta servicios de administración financiera y concierge, y no es un asesor de inversiones registrado, un corredor de bolsa (broker-dealer), una firma de contadores públicos (CPA) ni un bufete de abogados. No ofrecemos asesoría de inversiones, fiscal ni legal.`,
   hours: 'Lunes a viernes, de 9:00 a. m. a 6:00 p. m. (hora del Este) (marcador de posición)',
   location: 'Atendemos a clientes en todo el país, de forma totalmente virtual',
