@@ -100,7 +100,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - Open Graph / Twitter tags with a generated sharing image per language (`app/api/og/[locale]/route.tsx`).
 - `sitemap.xml` (`app/sitemap.ts`) and `robots.txt` (`app/robots.ts`), both using `NEXT_PUBLIC_SITE_URL`.
 - JSON-LD: Organization on every page, Service on each service page (`lib/jsonld.ts`).
-- Fonts (Cormorant Garamond + Inter) are self-hosted via `next/font`; imagery is inline SVG, so there are no heavy image downloads.
+- Fonts (Instrument Serif for headings and the logo, Inter for body text) are self-hosted via `next/font`; imagery is inline SVG, so there are no heavy image downloads.
 - Logo (the Arch): `components/layout/Logo.tsx` (header and footer), `app/icon.svg` (favicon), `app/apple-icon.tsx` (iOS home screen), and `public/brand/` (logo and mark as SVG with the lettering outlined, in navy for light backgrounds and `-reversed` for dark ones). Use the `public/brand/` files for print, email signatures and documents.
 - Semantic HTML, skip link, visible focus states, keyboard-accessible menu and accordions (native `<details>`), labelled form fields with linked error messages, and AA colour contrast.
 - Motion is limited to soft fades and is switched off for visitors who prefer reduced motion.

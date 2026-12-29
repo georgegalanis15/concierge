@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
-import { Cormorant_Garamond, Inter } from 'next/font/google';
+import { Instrument_Serif, Inter } from 'next/font/google';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { asLocale, routing } from '@/i18n/routing';
@@ -15,11 +15,12 @@ import '../globals.css';
 
 // Fonts are downloaded at build time and self-hosted by Next.js (no runtime requests to Google).
 // The basic "latin" subset already covers Spanish (á é í ó ú ñ ü ¿ ¡).
-const serif = Cormorant_Garamond({
+// Instrument Serif comes in a single weight (400), plus italic.
+const serif = Instrument_Serif({
   subsets: ['latin'],
-  weight: ['400', '500'],
+  weight: '400',
   style: ['normal', 'italic'],
-  variable: '--font-cormorant',
+  variable: '--font-instrument',
   display: 'swap',
 });
 
