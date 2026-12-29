@@ -101,6 +101,7 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - `sitemap.xml` (`app/sitemap.ts`) and `robots.txt` (`app/robots.ts`), both using `NEXT_PUBLIC_SITE_URL`.
 - JSON-LD: Organization on every page, Service on each service page (`lib/jsonld.ts`).
 - Fonts (Cormorant Garamond + Inter) are self-hosted via `next/font`; imagery is inline SVG, so there are no heavy image downloads.
+- Logo (the Arch): `components/layout/Logo.tsx` (header and footer), `app/icon.svg` (favicon), `app/apple-icon.tsx` (iOS home screen), and `public/brand/` (logo and mark as SVG with the lettering outlined, in navy for light backgrounds and `-reversed` for dark ones). Use the `public/brand/` files for print, email signatures and documents.
 - Semantic HTML, skip link, visible focus states, keyboard-accessible menu and accordions (native `<details>`), labelled form fields with linked error messages, and AA colour contrast.
 - Motion is limited to soft fades and is switched off for visitors who prefer reduced motion.
 
@@ -116,4 +117,4 @@ The form deliberately never asks for account numbers, SSNs or balances, and it r
 - [ ] `NEXT_PUBLIC_SITE_URL` set to your real domain
 - [ ] Spanish copy reviewed by a native speaker
 - [ ] Email provider connected (section 3)
-- [ ] Optional: a real logo (replace the text wordmark in `components/layout/Logo.tsx` and `app/icon.svg`)
+- [ ] Trademark clearance for the name "Clearbook" by a trademark attorney before launch (a near-identical CLEARBOOKS mark is registered for accounting services)

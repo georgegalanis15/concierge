@@ -46,18 +46,19 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-navy-900/10 bg-ivory-100/90 backdrop-blur supports-[backdrop-filter]:bg-ivory-100/80">
-      <Container className="flex h-20 items-center justify-between gap-6">
+      {/* Spacing tightens between 1024 and 1280px so the longer Spanish labels fit on one line. */}
+      <Container className="flex h-20 items-center justify-between gap-6 lg:gap-4 lg:px-6 xl:gap-6 xl:px-8">
         <Logo onClick={close} />
 
         <nav aria-label={t('primary')} className="hidden lg:block">
-          <ul className="flex items-center gap-8">
+          <ul className="flex items-center gap-4 xl:gap-8">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? 'page' : undefined}
                   className={cn(
-                    'py-2 text-sm tracking-wide text-navy-900/80 underline-offset-[10px] transition-colors hover:text-navy-900',
+                    'py-2 text-sm tracking-wide whitespace-nowrap text-navy-900/80 underline-offset-[10px] transition-colors hover:text-navy-900',
                     isActive(item.href) && 'text-navy-900 underline decoration-bronze-500',
                   )}
                 >
@@ -68,9 +69,9 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="hidden items-center gap-5 lg:flex">
+        <div className="hidden items-center gap-4 lg:flex xl:gap-5">
           <LanguageSwitcher />
-          <Link href="/contact" className={buttonClasses('primary', 'px-5 py-2.5')}>
+          <Link href="/contact" className={buttonClasses('primary', 'py-2.5 whitespace-nowrap lg:px-4 xl:px-6')}>
             {t('book')}
           </Link>
         </div>

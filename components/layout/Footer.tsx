@@ -36,7 +36,7 @@ export async function Footer({ locale }: { locale: AppLocale }) {
       <Container className="py-16 sm:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Logo className="text-ivory-50" />
+            <Logo className="text-ivory-50" onDark />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-ivory-100/75">{t('tagline')}</p>
             <p className="mt-4 text-sm text-ivory-100/75">{company.location}</p>
           </div>
